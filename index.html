@@ -72,12 +72,13 @@ label.t{display:flex;gap:6px;align-items:center;font-size:13px;color:var(--ink-2
     <span><i style="width:12px;height:12px;border-radius:50%;background:#7d6a9c"></i>colonia: lujo <i style="width:12px;height:12px;border-radius:50%;background:#b98a2c"></i> clase media <i style="width:12px;height:12px;border-radius:50%;background:#a3382b"></i> popular <i style="width:12px;height:12px;border-radius:50%;background:#2a5e7c"></i> Estado <i style="width:12px;height:12px;border-radius:50%;background:#5c6670"></i> industria</span>
   </div>
   <label class="t"><input type="checkbox" id="tgPlano"> plano de 1911 (Compañía Litográfica) <input type="range" id="opPlano" min="0" max="100" value="70" style="width:70px" aria-label="Opacidad del plano"></label>
+  <label class="t"><input type="checkbox" id="tgP29"> plano de 1929, hoja NW (Catastro del DDF) <input type="range" id="opP29" min="0" max="100" value="70" style="width:70px" aria-label="Opacidad del plano de 1929"></label>
   <label class="t"><input type="checkbox" id="tgMancha" checked> mancha urbana (1911, 1990, 2000, 2014)</label>
   <label class="t"><input type="checkbox" id="tgSin" checked> mostrar red actual sin fechar</label>
   <label class="t"><input type="checkbox" id="tgPol" checked> calles de Polanco (piloto)</label>
   <label class="t"><input type="checkbox" id="tgCol" checked> colonias con historia (puntos)</label>
   <div class="ficha" id="ficha"><span class="eyebrow">Ficha</span><span class="note">Haz clic en una calle o en el punto de una colonia.</span></div>
-  <p class="note">Geometría real de OpenStreetMap (ODbL). Fechas de apertura asignadas por nombre y tramo a partir de fuentes publicadas; cada tramo lleva su nivel de confianza. Polanco está fechado por secciones de fraccionamiento, pendiente de verificar contra los planos de 1929, 1941 y 1952. Mancha urbana de 1990, 2000 y 2014 del Atlas of Urban Expansion (NYU, Lincoln Institute, UN-Habitat). Plano de 1911 de la Compañía Litográfica y Tipográfica, colección David Rumsey, georreferenciado con cuatro puntos de control (error menor a 30 m). Mapa base de OpenStreetMap.</p>
+  <p class="note">Geometría real de OpenStreetMap (ODbL). Fechas de apertura asignadas por nombre y tramo a partir de fuentes publicadas; cada tramo lleva su nivel de confianza. Polanco está fechado por secciones de fraccionamiento, pendiente de verificar contra los planos de 1941 y 1952; las calles Lago y Miguel de Cervantes Saavedra que ya están en el plano de 1929 llevan "ya existe en 1929", que es fecha máxima y no año de apertura. Mancha urbana de 1990, 2000 y 2014 del Atlas of Urban Expansion (NYU, Lincoln Institute, UN-Habitat). Plano de 1911 de la Compañía Litográfica y Tipográfica, colección David Rumsey, georreferenciado con cuatro puntos de control (error menor a 30 m). Plano de 1929 de la Dirección del Catastro del DDF, hoja NW, University of Minnesota Libraries, georreferenciado con 14 puntos de control (error de 6 a 65 m). Mapa base de OpenStreetMap.</p>
 </aside>
 <div id="map"></div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -107,8 +108,12 @@ $('tgCol').addEventListener('change',updateCols);
 fetch('data/plano_1911.json').then(r=>r.json()).then(m=>{plano=L.imageOverlay('data/plano_1911.webp',m.bounds,{opacity:.7,interactive:false,pane:'plano',attribution:'Plano 1911: David Rumsey Map Collection'});
   const sync=()=>{if($('tgPlano').checked){plano.addTo(map);plano.setOpacity($('opPlano').value/100)}else map.removeLayer(plano)};
   $('tgPlano').addEventListener('change',sync);$('opPlano').addEventListener('input',sync)});
+// plano de 1929: una imagen por hoja georreferenciada (data/plano_1929.json)
+fetch('data/plano_1929.json').then(r=>r.json()).then(m=>{const hojas=m.hojas.map(h=>L.imageOverlay(h.file,h.bounds,{opacity:.7,interactive:false,pane:'plano',attribution:'Plano 1929: University of Minnesota Libraries'}));
+  const sync=()=>hojas.forEach(o=>{if($('tgP29').checked){o.addTo(map);o.setOpacity($('opP29').value/100)}else map.removeLayer(o)});
+  $('tgP29').addEventListener('change',sync);$('opP29').addEventListener('input',sync)});
 function lenKm(g){let s=0;const lines=g.type==='LineString'?[g.coordinates]:g.coordinates;for(const c of lines)for(let i=1;i<c.length;i++){const dx=(c[i][0]-c[i-1][0])*Math.cos(c[i][1]*Math.PI/180)*111.32,dy=(c[i][1]-c[i-1][1])*110.57;s+=Math.hypot(dx,dy)}return s}
-function ficha(p,extra){$('ficha').innerHTML=`<span class="eyebrow">Ficha</span><h3>${p.name||'(sin nombre)'}</h3><span class="m">${p.year?('abre hacia '+p.year):'sin fechar'}${p.kind?' · '+p.kind:''}${p.seccion?' · '+p.seccion:''}</span>${p.who?`<span>${p.who}</span>`:''}${p.conf?`<span class="m conf-${p.conf}">confianza ${p.conf}</span>`:''}${extra||''}`}
+function ficha(p,extra){$('ficha').innerHTML=`<span class="eyebrow">Ficha</span><h3>${p.name||'(sin nombre)'}</h3><span class="m">${p.year?((p.year_tipo==='ya_existe'?'ya existe en ':'abre hacia ')+p.year):'sin fechar'}${p.kind?' · '+p.kind:''}${p.seccion?' · '+p.seccion:''}</span>${p.who?`<span>${p.who}</span>`:''}${p.conf?`<span class="m conf-${p.conf}">confianza ${p.conf}</span>`:''}${p.nota?`<span>${p.nota}</span>`:''}${p.fuente?`<span class="src"><b>Fuente:</b> ${p.fuente}</span>`:''}${extra||''}`}
 // ---- capa de calles en un solo lienzo (ligera para teléfonos) ----
 // cada calle: {p: props, lines: [Float64Array lon,lat,...], bbox, pol: bool}
 const ROADS=[];let cumKm=[],cumN=[];

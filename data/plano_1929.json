@@ -1,0 +1,214 @@
+{
+ "source": "Plano de la Ciudad de México, formado por la Dirección del Catastro del Departamento del Distrito Federal, 1929, escala 1:10,000, cuatro hojas. University of Minnesota Libraries, John R. Borchert Map Library (colección p16022coll205).",
+ "hojas": [
+  {
+   "id": "NW",
+   "iiif": "https://cdm16022.contentdm.oclc.org/iiif/2/p16022coll205:689",
+   "file": "data/plano_1929_nw.webp",
+   "bounds": [
+    [
+     19.41708271823453,
+     -99.24549623913745
+    ],
+    [
+     19.47756804441479,
+     -99.15731661154894
+    ]
+   ],
+   "size": [
+    6171,
+    4489
+   ],
+   "m_por_pixel": 1.5,
+   "metodo": "Thin plate spline sobre 14 puntos de control (pixel de la imagen IIIF completa, 8416 x 11334, que viene girada con el poniente arriba; coordenadas actuales tomadas de la geometría de OpenStreetMap del repositorio). Reproyectada norte arriba en Web Mercator, transparente fuera del marco de la hoja. No se usó una transformación afín porque Lomas de Chapultepec está dibujada con otra escala y otro giro que el resto de la hoja.",
+   "error": "Dejando fuera un punto y prediciéndolo con los otros 13: de 6 a 65 m, mediana 38 m. Sin puntos de control al norponiente (Tacuba, Sotelo) ni en el borde poniente.",
+   "control_points": [
+    {
+     "nombre": "Columna de la Independencia",
+     "px": [
+      1336,
+      10150
+     ],
+     "lonlat": [
+      -99.1677,
+      19.427
+     ],
+     "error_sin_este_punto_m": 16
+    },
+    {
+     "nombre": "Paseo de la Reforma con Insurgentes (glorieta)",
+     "px": [
+      1903,
+      11200
+     ],
+     "lonlat": [
+      -99.15968,
+      19.43079
+     ],
+     "error_sin_este_punto_m": 63
+    },
+    {
+     "nombre": "Lago Victoria con Av. Amado Ramírez (hoy Ejército Nacional)",
+     "px": [
+      2683,
+      6837
+     ],
+     "lonlat": [
+      -99.19376,
+      19.43803
+     ],
+     "error_sin_este_punto_m": 44
+    },
+    {
+     "nombre": "Av. Amado Ramírez con Calzada de Chapultepec a Popotla (hoy Ejército Nacional con Mariano Escobedo)",
+     "px": [
+      2697,
+      8076
+     ],
+     "lonlat": [
+      -99.183461,
+      19.437408
+     ],
+     "error_sin_este_punto_m": 65
+    },
+    {
+     "nombre": "Río Consulado con Calzada México Tacuba",
+     "px": [
+      3522,
+      10298
+     ],
+     "lonlat": [
+      -99.16575,
+      19.44365
+     ],
+     "error_sin_este_punto_m": 42
+    },
+    {
+     "nombre": "Río Consulado con Calzada de los Gallos",
+     "px": [
+      5177,
+      10489
+     ],
+     "lonlat": [
+      -99.16394,
+      19.45583
+     ],
+     "error_sin_este_punto_m": 33
+    },
+    {
+     "nombre": "Lomas: Paseo de la Reforma con Montes Everest",
+     "px": [
+      700,
+      4425
+     ],
+     "lonlat": [
+      -99.21445,
+      19.423441
+     ],
+     "error_sin_este_punto_m": 6
+    },
+    {
+     "nombre": "Lomas: Paseo de la Reforma con Montes Altai",
+     "px": [
+      865,
+      5100
+     ],
+     "lonlat": [
+      -99.208935,
+      19.424878
+     ],
+     "error_sin_este_punto_m": 20
+    },
+    {
+     "nombre": "Lomas: Av. de los Pirineos con Montes Everest",
+     "px": [
+      430,
+      4420
+     ],
+     "lonlat": [
+      -99.214485,
+      19.42128
+     ],
+     "error_sin_este_punto_m": 18
+    },
+    {
+     "nombre": "Castillo de Chapultepec (centro del edificio)",
+     "px": [
+      381,
+      8350
+     ],
+     "lonlat": [
+      -99.1819,
+      19.4204
+     ],
+     "error_sin_este_punto_m": 42
+    },
+    {
+     "nombre": "Vía de los FF.CC. Nacionales con Calzada de Chapultepec a Popotla (hoy Marina Nacional con Mariano Escobedo)",
+     "px": [
+      4090,
+      8201
+     ],
+     "lonlat": [
+      -99.18245,
+      19.4482
+     ],
+     "error_sin_este_punto_m": 10
+    },
+    {
+     "nombre": "Lomas: Paseo de la Reforma con Av. El Prado Norte",
+     "px": [
+      1148,
+      5444
+     ],
+     "lonlat": [
+      -99.205872,
+      19.426909
+     ],
+     "error_sin_este_punto_m": 18
+    },
+    {
+     "nombre": "Calzada de Legaria con Río San Joaquín",
+     "px": [
+      3953,
+      5289
+     ],
+     "lonlat": [
+      -99.20599,
+      19.44781
+     ],
+     "error_sin_este_punto_m": 50
+    },
+    {
+     "nombre": "Laguna de Mayrán con vía de los FF.CC. Nacionales (hoy Marina Nacional)",
+     "px": [
+      3094,
+      9013
+     ],
+     "lonlat": [
+      -99.176222,
+      19.440723
+     ],
+     "error_sin_este_punto_m": 46
+    }
+   ]
+  }
+ ],
+ "hojas_pendientes": [
+  {
+   "id": "NE",
+   "iiif": "https://cdm16022.contentdm.oclc.org/iiif/2/p16022coll205:691",
+   "nota": "otra copia: p16022coll205:687"
+  },
+  {
+   "id": "SE",
+   "iiif": "https://cdm16022.contentdm.oclc.org/iiif/2/p16022coll205:690",
+   "nota": "lleva el título, la escala y la leyenda"
+  },
+  {
+   "id": "SW",
+   "iiif": "https://cdm16022.contentdm.oclc.org/iiif/2/p16022coll205:688",
+   "nota": "guardada de cabeza"
+  }
+ ]
+}
