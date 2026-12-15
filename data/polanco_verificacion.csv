@@ -79,7 +79,7 @@ Calzada Mahatma Gandhi,Chapultepec Morales,1924,media,7,,,,,,,
 3a Cerrada Lago Silverio,"Granada, Irrigación, Anáhuac",1950,baja,1,,,,,,,
 Avenida Irrigación,"Granada, Irrigación, Anáhuac",1950,baja,2,,,,,,,
 Avenida Río San Joaquín,"Granada, Irrigación, Anáhuac",1979,baja,5,,,,,,,
-Boulevard Miguel de Cervantes Saavedra,"Granada, Irrigación, Anáhuac",2008,baja,3,,sí,,,,"Plano de la Ciudad de México 1929, Dirección del Catastro DDF, 1:10,000, hoja NW (U. of Minnesota, p16022coll205:689)","en 1929 ""Calle Miguel Cervantes Saavedra"" y una cerrada; Rotulada en 1929 con manzanas numeradas entre la Avenida Amado Ramírez, el Sanatorio de la Beneficencia Española y la Cervecería Modelo; el año asignado (2008) queda tarde."
+Boulevard Miguel de Cervantes Saavedra,"Granada, Irrigación, Anáhuac",2008,baja,3,,parcial,,,,"Plano de la Ciudad de México 1929, Dirección del Catastro DDF, 1:10,000, hoja NW (U. of Minnesota, p16022coll205:689)","En 1929 es la Calle Miguel Cervantes Saavedra, rotulada y con trazo continuo entre Lago Zurich y Lago Victoria: 2 de los 3 tramos llevan 1929 en el mapa. El tramo al poniente de Lago Zurich cae en trazo discontinuo y quedó sin fecha. El año asignado (2008) quedaba tarde."
 Calle Ferrocarril de Cuernavaca,"Granada, Irrigación, Anáhuac",1950,baja,8,,,,,,,
 Calle Lago Como,"Granada, Irrigación, Anáhuac",1950,baja,1,,,,,,,
 Calle Lago Filt,"Granada, Irrigación, Anáhuac",1950,baja,1,,,,,,,
@@ -88,12 +88,12 @@ Calle Lago Iseo,"Granada, Irrigación, Anáhuac",1950,baja,3,,,,,,,
 Calle Lago Manitoba,"Granada, Irrigación, Anáhuac",1950,baja,1,,,,,,,
 Calle Lago Mask,"Granada, Irrigación, Anáhuac",1950,baja,1,,sí,,,,"Plano de la Ciudad de México 1929, Dirección del Catastro DDF, 1:10,000, hoja NW (U. of Minnesota, p16022coll205:689)","Rotulada en 1929 con manzanas numeradas entre la Avenida Amado Ramírez, el Sanatorio de la Beneficencia Española y la Cervecería Modelo; el año asignado (1950) queda tarde."
 Calle Lago Muritz,"Granada, Irrigación, Anáhuac",1950,baja,2,,,,,,,
-Calle Lago Neuchatel,"Granada, Irrigación, Anáhuac",1950,baja,1,,sí,,,,"Plano de la Ciudad de México 1929, Dirección del Catastro DDF, 1:10,000, hoja NW (U. of Minnesota, p16022coll205:689)","Rotulada en 1929 con manzanas numeradas entre la Avenida Amado Ramírez, el Sanatorio de la Beneficencia Española y la Cervecería Modelo; el año asignado (1950) queda tarde."
+Calle Lago Neuchatel,"Granada, Irrigación, Anáhuac",1950,baja,1,,parcial,,,,"Plano de la Ciudad de México 1929, Dirección del Catastro DDF, 1:10,000, hoja NW (U. of Minnesota, p16022coll205:689)","Rotulada en 1929 (C. LAGO NEUCHATEL) en las manzanas entre la Avenida de los Morales y la Calle Miguel Cervantes Saavedra. El único tramo del archivo queda más al norte, en zona de trazo discontinuo que la leyenda no explica; en el mapa quedó sin fecha."
 Calle Lago Seúl,"Granada, Irrigación, Anáhuac",1950,baja,1,,,,,,,
 Calle Lago Silverio,"Granada, Irrigación, Anáhuac",1950,baja,1,,,,,,,
 Calle Lago Victoria,"Granada, Irrigación, Anáhuac",1950,baja,1,,sí,,,,"Plano de la Ciudad de México 1929, Dirección del Catastro DDF, 1:10,000, hoja NW (U. of Minnesota, p16022coll205:689)","Rotulada en 1929 con manzanas numeradas entre la Avenida Amado Ramírez, el Sanatorio de la Beneficencia Española y la Cervecería Modelo; el año asignado (1950) queda tarde."
 Calle Lago Xochimilco,"Granada, Irrigación, Anáhuac",1950,baja,1,,,,,,,
-Calle Lago Zurich,"Granada, Irrigación, Anáhuac",1950,baja,2,,sí,,,,"Plano de la Ciudad de México 1929, Dirección del Catastro DDF, 1:10,000, hoja NW (U. of Minnesota, p16022coll205:689)","Rotulada en 1929 con manzanas numeradas entre la Avenida Amado Ramírez, el Sanatorio de la Beneficencia Española y la Cervecería Modelo; el año asignado (1950) queda tarde."
+Calle Lago Zurich,"Granada, Irrigación, Anáhuac",1950,baja,2,,parcial,,,,"Plano de la Ciudad de México 1929, Dirección del Catastro DDF, 1:10,000, hoja NW (U. of Minnesota, p16022coll205:689)","Rotulada en 1929 (C. LAGO ZURICH). De los 2 tramos, el que cruza la fila de manzanas al norte de Cervantes Saavedra va en trazo continuo (1929 en el mapa); el que sigue al norte hasta el río San Joaquín cae en trazo discontinuo y quedó sin fecha."
 Calle Lago de la Mancha,"Granada, Irrigación, Anáhuac",1950,baja,2,,,,,,,
 Calle Laguna Yuriria,"Granada, Irrigación, Anáhuac",1950,baja,2,,,,,,,
 Calle Laguna de Mayrán,"Granada, Irrigación, Anáhuac",1950,baja,4,,,,,,,
@@ -108,7 +108,7 @@ Calzada General Mariano Escobedo,"Granada, Irrigación, Anáhuac",1950,baja,2,,,
 Cerada Miguel de Cervantes,"Granada, Irrigación, Anáhuac",1950,baja,1,,,,,,,
 Cerrada 2da Lago Muritz,"Granada, Irrigación, Anáhuac",1950,baja,1,,,,,,,
 Lago Bangueolo,"Granada, Irrigación, Anáhuac",1950,baja,1,,sí,,,,"Plano de la Ciudad de México 1929, Dirección del Catastro DDF, 1:10,000, hoja NW (U. of Minnesota, p16022coll205:689)","Rotulada en 1929 con manzanas numeradas entre la Avenida Amado Ramírez, el Sanatorio de la Beneficencia Española y la Cervecería Modelo; el año asignado (1950) queda tarde."
-Privada Miguel de Cervantes,"Granada, Irrigación, Anáhuac",1950,baja,1,,,,,,,
+Privada Miguel de Cervantes,"Granada, Irrigación, Anáhuac",1950,baja,1,,sí,,,,"Plano de la Ciudad de México 1929, Dirección del Catastro DDF, 1:10,000, hoja NW (U. of Minnesota, p16022coll205:689)","En 1929 es la Cda. M. Cervantes Saavedra, rotulada y con trazo continuo, de la Calle Miguel Cervantes Saavedra hacia el río San Joaquín (1929 en el mapa)."
 Prolongación Moliere,"Granada, Irrigación, Anáhuac",2008,baja,7,,,,,,,
 (sin nombre),Lomas de Chapultepec,1922,media,25,,,,,,,
 Autopista Urbana Norte,Lomas de Chapultepec,2012,alta,8,,,,,,,
@@ -259,7 +259,7 @@ Calle Lago Meru,"Polanco III, Reforma",1945,baja,1,,sí,,,,"Plano de la Ciudad d
 Calle Lago Muritz,"Polanco III, Reforma",1945,baja,1,,,,,,,
 Calle Lago Nargis,"Polanco III, Reforma",1945,baja,1,,sí,,,,"Plano de la Ciudad de México 1929, Dirección del Catastro DDF, 1:10,000, hoja NW (U. of Minnesota, p16022coll205:689)","Rotulada en 1929 con manzanas numeradas entre la Avenida Amado Ramírez, el Sanatorio de la Beneficencia Española y la Cervecería Modelo; el año asignado (1945) queda tarde."
 Calle Lago Nyasa,"Polanco III, Reforma",1945,baja,2,,,,,,,
-Calle Lago Onega,"Polanco III, Reforma",1945,baja,2,,sí,,,,"Plano de la Ciudad de México 1929, Dirección del Catastro DDF, 1:10,000, hoja NW (U. of Minnesota, p16022coll205:689)","Rotulada en 1929 con manzanas numeradas entre la Avenida Amado Ramírez, el Sanatorio de la Beneficencia Española y la Cervecería Modelo; el año asignado (1945) queda tarde."
+Calle Lago Onega,"Polanco III, Reforma",1945,baja,2,,parcial,,,,"Plano de la Ciudad de México 1929, Dirección del Catastro DDF, 1:10,000, hoja NW (U. of Minnesota, p16022coll205:689)",Rotulada en 1929 con trazo continuo entre la Avenida Amado Ramírez y el río San Joaquín (1929 en el mapa). El tramo corto entre el río y Lago Alberto cae en trazo discontinuo y quedó sin fecha.
 Calle Lago Tangañica,"Polanco III, Reforma",1945,baja,1,,sí,,,,"Plano de la Ciudad de México 1929, Dirección del Catastro DDF, 1:10,000, hoja NW (U. of Minnesota, p16022coll205:689)","Rotulada en 1929 con manzanas numeradas entre la Avenida Amado Ramírez, el Sanatorio de la Beneficencia Española y la Cervecería Modelo; el año asignado (1945) queda tarde."
 Calle Lago Victoria,"Polanco III, Reforma",1945,baja,1,,sí,,,,"Plano de la Ciudad de México 1929, Dirección del Catastro DDF, 1:10,000, hoja NW (U. of Minnesota, p16022coll205:689)","Rotulada en 1929 con manzanas numeradas entre la Avenida Amado Ramírez, el Sanatorio de la Beneficencia Española y la Cervecería Modelo; el año asignado (1945) queda tarde."
 Calle Lago Xochimilco,"Polanco III, Reforma",1945,baja,2,,,,,,,
