@@ -253,21 +253,21 @@
    "file": "data/plano_1929_ne.webp",
    "bounds": [
     [
-     19.414684225741077,
-     -99.15936668914803
+     19.414443765668935,
+     -99.15934597894322
     ],
     [
-     19.475897921683853,
-     -99.07021538522245
+     19.475900043915527,
+     -99.06999462400708
     ]
    ],
    "size": [
-    6239,
-    4543
+    6253,
+    4561
    ],
    "m_por_pixel": 1.5,
-   "metodo": "Thin plate spline sobre puntos de control (pixel de la imagen IIIF completa, ya viene con el norte arriba) más puntos de empalme en el corte con la hoja NW. Reproyectada en Web Mercator, transparente fuera del marco. Los cortes de las dos hojas coinciden fila a fila (el Río Consulado, San Cosme, Reforma y el rótulo AMA|DO NERVO siguen de una hoja a la otra); sin empalme quedaba una franja vacía de hasta 300 m en el norte.",
-   "error": "Dejando fuera un punto de control y prediciéndolo con los demás: de 10 a 87 m, mediana 21 m. Los puntos más débiles son los del Gran Canal (solo hay dos al oriente) y Guerrero con Mosqueta. Sin puntos de control en el sureste (Balbuena, Puerto Central Aéreo).",
+   "metodo": "Thin plate spline sobre puntos de control (pixel de la imagen IIIF completa, ya viene con el norte arriba) más puntos de empalme en el corte con la hoja NW. Reproyectada en Web Mercator, transparente fuera del marco. Los cortes de las dos hojas coinciden fila a fila (el Río Consulado, San Cosme, Reforma y el rótulo AMA|DO NERVO siguen de una hoja a la otra); sin empalme quedaba una franja vacía de hasta 300 m en el norte. El 15 dic 2026 se agregaron 5 puntos de empalme en el corte sur con la hoja SE (Calzada de la Piedad, Niño Perdido, San Antonio Abad, Calzada de la Viga y el canal del parque): en ese corte la hoja NE quedaba de 34 a 92 m al poniente de las calles actuales y la SE de 43 m al poniente a 22 m al oriente, así que se tomó la posición de la SE.",
+   "error": "Dejando fuera un punto de control y prediciéndolo con los demás: de 13 a 87 m, mediana 24 m. Los puntos más débiles son los del Gran Canal (solo hay dos al oriente) y Guerrero con Mosqueta. Sin puntos de control en el sureste (Balbuena, Puerto Central Aéreo).",
    "control_points": [
     {
      "nombre": "Paseo de la Reforma con Av. Juárez y Bucareli (glorieta del Caballito)",
@@ -318,7 +318,7 @@
       -99.14204,
       19.42675
      ],
-     "error_sin_este_punto_m": 16,
+     "error_sin_este_punto_m": 15,
      "fuente": "cruce de calles en la geometría OSM del repositorio"
     },
     {
@@ -383,7 +383,7 @@
       -99.1223,
       19.45977
      ],
-     "error_sin_este_punto_m": 27,
+     "error_sin_este_punto_m": 26,
      "fuente": "cruce de calles en la geometría OSM del repositorio"
     },
     {
@@ -396,7 +396,7 @@
       -99.133035,
       19.425935
      ],
-     "error_sin_este_punto_m": 10,
+     "error_sin_este_punto_m": 31,
      "fuente": "cruce de calles en la geometría OSM del repositorio"
     },
     {
@@ -409,7 +409,7 @@
       -99.15367,
       19.42592
      ],
-     "error_sin_este_punto_m": 12,
+     "error_sin_este_punto_m": 17,
      "fuente": "cruce de calles en la geometría OSM del repositorio"
     },
     {
@@ -474,7 +474,7 @@
       -99.10339,
       19.44734
      ],
-     "error_sin_este_punto_m": 77,
+     "error_sin_este_punto_m": 76,
      "fuente": "cruce de calles en la geometría OSM del repositorio"
     },
     {
@@ -580,16 +580,361 @@
       19.418676
      ],
      "fuente": "punto del corte entre las hojas NW y NE; coordenada calculada con la otra hoja o con el promedio de las dos"
+    },
+    {
+     "nombre": "Empalme con hoja SE: Calzada de la Piedad",
+     "tipo": "empalme",
+     "px": [
+      702,
+      8240
+     ],
+     "lonlat": [
+      -99.154357,
+      19.417587
+     ],
+     "px_hoja_SE": [
+      632,
+      108
+     ],
+     "fuente": "punto del corte entre las hojas NE y SE; coordenada calculada con la hoja SE, que en el corte queda más cerca de las calles actuales"
+    },
+    {
+     "nombre": "Empalme con hoja SE: Niño Perdido",
+     "tipo": "empalme",
+     "px": [
+      1987,
+      8240
+     ],
+     "lonlat": [
+      -99.144053,
+      19.417084
+     ],
+     "px_hoja_SE": [
+      1925,
+      108
+     ],
+     "fuente": "punto del corte entre las hojas NE y SE; coordenada calculada con la hoja SE, que en el corte queda más cerca de las calles actuales"
+    },
+    {
+     "nombre": "Empalme con hoja SE: San Antonio Abad",
+     "tipo": "empalme",
+     "px": [
+      3203,
+      8240
+     ],
+     "lonlat": [
+      -99.134115,
+      19.41664
+     ],
+     "px_hoja_SE": [
+      3140,
+      108
+     ],
+     "fuente": "punto del corte entre las hojas NE y SE; coordenada calculada con la hoja SE, que en el corte queda más cerca de las calles actuales"
+    },
+    {
+     "nombre": "Empalme con hoja SE: Calzada de la Viga",
+     "tipo": "empalme",
+     "px": [
+      3998,
+      8240
+     ],
+     "lonlat": [
+      -99.127818,
+      19.416348
+     ],
+     "px_hoja_SE": [
+      3937,
+      108
+     ],
+     "fuente": "punto del corte entre las hojas NE y SE; coordenada calculada con la hoja SE, que en el corte queda más cerca de las calles actuales"
+    },
+    {
+     "nombre": "Empalme con hoja SE: canal del parque",
+     "tipo": "empalme",
+     "px": [
+      5577,
+      8240
+     ],
+     "lonlat": [
+      -99.114982,
+      19.415875
+     ],
+     "px_hoja_SE": [
+      5500,
+      108
+     ],
+     "fuente": "punto del corte entre las hojas NE y SE; coordenada calculada con la hoja SE, que en el corte queda más cerca de las calles actuales"
+    }
+   ]
+  },
+  {
+   "id": "SE",
+   "iiif": "https://cdm16022.contentdm.oclc.org/iiif/2/p16022coll205:690",
+   "file": "data/plano_1929_se.webp",
+   "bounds": [
+    [
+     19.398794274368697,
+     -99.15919393894234
+    ],
+    [
+     19.4175143418884,
+     -99.11079588374184
+    ]
+   ],
+   "size": [
+    3387,
+    1389
+   ],
+   "m_por_pixel": 1.5,
+   "recorte": "Solo la franja norte de la hoja, pixeles x 85 a 6000 y y 132 a 2300 de la imagen IIIF (10754 x 8506, ya viene con el norte arriba): Doctores, Obrera, Buenos Aires, Tránsito, La Viga y el Río de la Piedad. El resto de la hoja es el título, la lista de edificios y la leyenda sobre terreno sin trazo (Delegaciones General Anaya e Ixtacalco). Quedan fuera la tira poniente (La Piedad, Narvarte), que no tiene rótulos legibles ni puntos de control y se empalmará con la hoja SW, y el oriente de la franja (Ixtacalco, Río Churubusco), que no tiene puntos verificables. Las filas 80 a 131 de arriba quedan fuera porque el escaneo trae el brillo de la funda de plástico y el trazo casi no se ve; por eso entre esta hoja y la NE queda una franja vacía de unos 22 pixeles del escaneo (alrededor de 18 m).",
+   "metodo": "Thin plate spline sobre 16 puntos de control, reproyectada en Web Mercator, transparente fuera del recorte. El corte norte coincide con el corte sur de la hoja NE: Calzada de la Piedad, Niño Perdido, San Antonio Abad, Calzada de la Viga y el rótulo CALZADA DE LA VIGA siguen de una hoja a la otra. Los puntos los propuso un agente de modelo más barato y cada uno se revisó contra su recorte y contra la geometría OSM del repositorio.",
+   "error": "Dejando fuera un punto de control y prediciéndolo con los demás: de 8 a 55 m, mediana 22 m. Sin puntos al oriente del pixel x 4750; los dos más orientales (camino al oriente del parque con Calzada de San Esteban y con Calle de la Resurrección, hoy Congreso de la Unión) tienen confianza baja porque su rótulo de 1929 no se lee.",
+   "control_points": [
+    {
+     "nombre": "Calle Dr. Vértiz (Prol.) con Canal de Desagüe / Río de la Piedad (hoy Av. Dr. José María Vértiz con Viaducto Miguel Alemán)",
+     "px": [
+      1225,
+      1880
+     ],
+     "lonlat": [
+      -99.150229,
+      19.403908
+     ],
+     "error_sin_este_punto_m": 17,
+     "confianza": "alta",
+     "nota": "Canal de Desagüe (doble línea azul) rotulado; calle Prolongación Dr. Vértiz llega perpendicular al canal. Hoy Viaducto sigue el canal. Cruce leído en el eje de la calle (x) y centro del canal (y).",
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Calzada de la Piedad con Canal de Desagüe (hoy Av. Cuauhtémoc con Viaducto)",
+     "px": [
+      575,
+      1880
+     ],
+     "lonlat": [
+      -99.155421,
+      19.403916
+     ],
+     "error_sin_este_punto_m": 34,
+     "confianza": "media",
+     "nota": "Calzada de la Piedad (doble línea roja punteada, rotulada \"Calzada de la Piedad\") cruza el canal con hueco de puente. Sin etiqueta de cruce.",
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Calzada de San Antonio Abad con Río de la Piedad (hoy Calzada de Tlalpan con Viaducto)",
+     "px": [
+      2945,
+      1885
+     ],
+     "lonlat": [
+      -99.136505,
+      19.403403
+     ],
+     "error_sin_este_punto_m": 31,
+     "confianza": "alta",
+     "nota": "Calzada de San Antonio Abad termina en el Río de la Piedad (canal azul con cruces); callejón entre manzana \"Jesús\" y Casa del Niño.",
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Calle Cuéllar (diagonal Col. Obrera) con Calzada de San Antonio Abad (hoy Calle José Tomás Cuéllar con Calzada San Antonio Abad)",
+     "px": [
+      3052,
+      568
+     ],
+     "lonlat": [
+      -99.134981,
+      19.413207
+     ],
+     "error_sin_este_punto_m": 21,
+     "confianza": "alta",
+     "nota": "Diagonal de la Col. Obrera (hoy José Tomás Cuéllar) llega a la Calzada de San Antonio Abad (rotulada \"Calzada de San A...\"); cruce nítido.",
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Calzada del Chavacano con Calzada de San Antonio Abad (hoy Calzada Chabacano con San Antonio Abad)",
+     "px": [
+      3015,
+      1232
+     ],
+     "lonlat": [
+      -99.135644,
+      19.408156
+     ],
+     "error_sin_este_punto_m": 14,
+     "confianza": "alta",
+     "nota": "\"Calzada del Chavacano\" rotulada, sale al este de San Antonio Abad (línea roja punteada del límite a su lado).",
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Calzada de la Piedad con calle de Col. Buenos Aires (hoy Av. Cuauhtémoc con Av. Baja California / Dr. Morones Prieto)",
+     "px": [
+      575,
+      1562
+     ],
+     "lonlat": [
+      -99.15526,
+      19.40657
+     ],
+     "error_sin_este_punto_m": 33,
+     "confianza": "media",
+     "nota": "Calle E-O de Col. Buenos Aires cruza la Calzada de la Piedad; nombre de la calle ilegible (solo \"CAL...\"). Identificación por alineación con la capa actual.",
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Calle Dr. Vértiz con calle de Col. Buenos Aires (hoy Av. Dr. J. M. Vértiz con Dr. Morones Prieto)",
+     "px": [
+      1268,
+      1510
+     ],
+     "lonlat": [
+      -99.1497,
+      19.40688
+     ],
+     "error_sin_este_punto_m": 24,
+     "confianza": "media",
+     "nota": "Prolongación Dr. Vértiz cruza la calle E-O de Col. Buenos Aires; cruce con diagonales cercanas, posición ±15 px. Nombre E-O ilegible.",
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Calzada Niño Perdido con calle de Col. Buenos Aires (hoy Eje Central L. Cárdenas con Dr. Morones Prieto / J. Peón Contreras)",
+     "px": [
+      1888,
+      1410
+     ],
+     "lonlat": [
+      -99.14465,
+      19.40718
+     ],
+     "error_sin_este_punto_m": 25,
+     "confianza": "media",
+     "nota": "Calzada Niño Perdido (borde rojo punteado) cruza la calle E-O de Col. Buenos Aires (\"...IRES\"); calle E-O tomada como Peón Contreras/Morones Prieto por alineación.",
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Calzada de la Piedad con Calzada de los Cuartos (hoy Av. Cuauhtémoc con Calzada Casa del Obrero Mundial)",
+     "px": [
+      555,
+      2207
+     ],
+     "lonlat": [
+      -99.155552,
+      19.401785
+     ],
+     "error_sin_este_punto_m": 55,
+     "confianza": "media",
+     "nota": "\"Calzada de los Cuartos\" rotulada; cruce con la Calzada de la Piedad. Hoy Calzada Casa del Obrero Mundial: identificación por alineación (35 px de diferencia en y respecto a la capa actual).",
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Calzada de la Viga con Río de la Piedad, Puente (hoy Calzada de la Viga con Viaducto)",
+     "px": [
+      4270,
+      1690
+     ],
+     "lonlat": [
+      -99.125741,
+      19.404146
+     ],
+     "error_sin_este_punto_m": 52,
+     "confianza": "media",
+     "nota": "Calzada de la Viga (rotulada) cruza el Río de la Piedad; rótulo \"PUENTE\" junto al cruce.",
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Calzada de la Viga con Calzada del Chavacano (glorieta; hoy Calzada de la Viga con Calzada Chabacano / Av. Morelos)",
+     "px": [
+      4050,
+      1100
+     ],
+     "lonlat": [
+      -99.12764,
+      19.40898
+     ],
+     "error_sin_este_punto_m": 34,
+     "confianza": "media",
+     "nota": "Glorieta/plaza donde \"Calzada del Chavacano\" (rotulada) llega a la Calzada de la Viga; centro de la plaza, incertidumbre ±30 px.",
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Camino al E del parque con Calzada de S. Esteban (hoy Av. Congreso de la Unión con Av. Morelos)",
+     "px": [
+      4750,
+      1035
+     ],
+     "lonlat": [
+      -99.12173,
+      19.40916
+     ],
+     "error_sin_este_punto_m": 8,
+     "confianza": "baja",
+     "nota": "Camino N-S al E del parque con calle E-O (Cal. de S. Esteban). Rótulo del camino N-S ilegible (\"CALZAD...\"); identificación solo geométrica. Baja confianza.",
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Calzada de la Viga con Calzada Sta. Crucita / Cal. de la Resurrección (glorieta; hoy Calzada de la Viga con Av. del Taller)",
+     "px": [
+      3930,
+      498
+     ],
+     "lonlat": [
+      -99.12817,
+      19.41343
+     ],
+     "error_sin_este_punto_m": 16,
+     "confianza": "media",
+     "nota": "Glorieta en la Calzada de la Viga con calle E-O (Calzada Sta. Crucita al O, Cal. de la Resurrección al E). Hoy Av. del Taller. Centro de la glorieta, ±20 px.",
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Camino al E del parque con Cal. de la Resurrección (hoy Av. Congreso de la Unión con Av. del Taller)",
+     "px": [
+      4715,
+      437
+     ],
+     "lonlat": [
+      -99.12164,
+      19.41371
+     ],
+     "error_sin_este_punto_m": 18,
+     "confianza": "baja",
+     "nota": "Cal. de la Resurrección (rotulada) llega al camino N-S al E del parque; rótulo del camino ilegible. Identificación geométrica. Baja confianza.",
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Calzada Niño Perdido con calle Dr. Balmis (hoy Eje Central con Dr. Balmis / Manuel Payno)",
+     "px": [
+      1957,
+      478
+     ],
+     "lonlat": [
+      -99.14393,
+      19.41429
+     ],
+     "error_sin_este_punto_m": 17,
+     "confianza": "media",
+     "nota": "Calzada Niño Perdido (rotulada) con calle E-O de Col. Doctores bajo bloque rotulado \"BALMIS\" (rótulo en el borde inferior de la manzana 10-3).",
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Calle Dr. Vértiz con calle Dr. Balmis (hoy Av. Dr. J. M. Vértiz con Dr. Balmis)",
+     "px": [
+      1405,
+      458
+     ],
+     "lonlat": [
+      -99.14832,
+      19.41462
+     ],
+     "error_sin_este_punto_m": 17,
+     "confianza": "media",
+     "nota": "Calle Dr. Vértiz (rotulada \"VERTIZ\") con calle E-O bajo manzana \"10 3 BALMIS\". Misma calle E-O que R.",
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
     }
    ]
   }
  ],
  "hojas_pendientes": [
-  {
-   "id": "SE",
-   "iiif": "https://cdm16022.contentdm.oclc.org/iiif/2/p16022coll205:690",
-   "nota": "lleva el título, la escala y la leyenda"
-  },
   {
    "id": "SW",
    "iiif": "https://cdm16022.contentdm.oclc.org/iiif/2/p16022coll205:688",
