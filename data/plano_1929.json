@@ -674,20 +674,20 @@
    "file": "data/plano_1929_se.webp",
    "bounds": [
     [
-     19.398794274368697,
-     -99.15919393894234
+     19.398784696337273,
+     -99.15929060066182
     ],
     [
-     19.4175143418884,
-     -99.11079588374184
+     19.417774296644332,
+     -99.11079251995601
     ]
    ],
    "size": [
-    3387,
-    1389
+    3394,
+    1409
    ],
    "m_por_pixel": 1.5,
-   "recorte": "Solo la franja norte de la hoja, pixeles x 85 a 6000 y y 132 a 2300 de la imagen IIIF (10754 x 8506, ya viene con el norte arriba): Doctores, Obrera, Buenos Aires, Tránsito, La Viga y el Río de la Piedad. El resto de la hoja es el título, la lista de edificios y la leyenda sobre terreno sin trazo (Delegaciones General Anaya e Ixtacalco). Quedan fuera la tira poniente (La Piedad, Narvarte), que no tiene rótulos legibles ni puntos de control y se empalmará con la hoja SW, y el oriente de la franja (Ixtacalco, Río Churubusco), que no tiene puntos verificables. Las filas 80 a 131 de arriba quedan fuera porque el escaneo trae el brillo de la funda de plástico y el trazo casi no se ve; por eso entre esta hoja y la NE queda una franja vacía de unos 22 pixeles del escaneo (alrededor de 18 m).",
+   "recorte": "Solo la franja norte de la hoja, pixeles x 71 a 6000 y y 80 a 2300 de la imagen IIIF (10754 x 8506, ya viene con el norte arriba): Doctores, Obrera, Buenos Aires, Tránsito, La Viga y el Río de la Piedad. El resto de la hoja es el título, la lista de edificios y la leyenda sobre terreno sin trazo (Delegaciones General Anaya e Ixtacalco). Quedan fuera la tira poniente al sur del Viaducto (La Piedad, Narvarte), que no tiene rótulos legibles ni puntos de control, y el oriente de la franja (Ixtacalco, Río Churubusco), que no tiene puntos verificables. En las filas 75 a 165 el escaneo trae el brillo de la funda de plástico: desde el 15 dic 2026 esos pixeles (azul mayor a 200, el papel no pasa de 180) quedan transparentes y el resto se muestra, así que entre esta hoja y la NE queda una línea delgada y cortada en vez de una franja vacía.",
    "metodo": "Thin plate spline sobre 16 puntos de control, reproyectada en Web Mercator, transparente fuera del recorte. El corte norte coincide con el corte sur de la hoja NE: Calzada de la Piedad, Niño Perdido, San Antonio Abad, Calzada de la Viga y el rótulo CALZADA DE LA VIGA siguen de una hoja a la otra. Los puntos los propuso un agente de modelo más barato y cada uno se revisó contra su recorte y contra la geometría OSM del repositorio.",
    "error": "Dejando fuera un punto de control y prediciéndolo con los demás: de 8 a 55 m, mediana 22 m. Sin puntos al oriente del pixel x 4750; los dos más orientales (camino al oriente del parque con Calzada de San Esteban y con Calle de la Resurrección, hoy Congreso de la Unión) tienen confianza baja porque su rótulo de 1929 no se lee.",
    "control_points": [
@@ -932,13 +932,523 @@
      "fuente": "cruce de calles en la geometría OSM del repositorio"
     }
    ]
-  }
- ],
- "hojas_pendientes": [
+  },
   {
    "id": "SW",
    "iiif": "https://cdm16022.contentdm.oclc.org/iiif/2/p16022coll205:688",
-   "nota": "guardada de cabeza"
+   "nota": "la imagen IIIF (8463 de ancho por 11296 de alto) viene girada con el norte a la izquierda; se giró 90 grados a la derecha. Los px de los puntos están en la imagen IIIF sin girar.",
+   "file": "data/plano_1929_sw.webp",
+   "bounds": [
+    [
+     19.361472183652246,
+     -99.19288289707133
+    ],
+    [
+     19.418514779158688,
+     -99.15870275297935
+    ]
+   ],
+   "size": [
+    2392,
+    4232
+   ],
+   "m_por_pixel": 1.5,
+   "recorte": "Pixeles x 95 a 7400 y y 83 a 4095 de la imagen IIIF (en la hoja girada con el norte arriba, x 7200 a 11212 y y 95 a 7400): Tacubaya, San Miguel Chapultepec, Condesa e Hipódromo, Roma Sur, Escandón, San Pedro de los Pinos, Del Valle y Mixcoac hasta el límite con San Ángel. Queda fuera el poniente de la hoja (Lomas de Chapultepec, segunda sección del bosque, Molino del Rey, Belén, Santa Fe y las barrancas), donde no hay cruces dibujados que coincidan con calles de los datos del repositorio. En las filas de arriba, junto al corte con la hoja NW, el escaneo trae el brillo de la funda de plástico: esos pixeles (azul mayor a 200, el papel no pasa de 180) quedan transparentes, así que en ese corte queda una línea delgada y cortada.",
+   "metodo": "Thin plate spline sobre 19 puntos de control más 13 puntos de empalme, reproyectada en Web Mercator, transparente fuera del recorte. Antes del empalme, en el corte con la NW esta hoja quedaba de 37 a 90 m de aquella (lo más lejos en Roma Sur), y en el corte con la SE de 27 a 55 m. Para no mover las hojas ya publicadas, la SW toma la posición de la NW en su borde norte (6 puntos) y la de la SE en su borde oriente (7 puntos). En el corte con la SE la SW quedaba más cerca de las calles actuales (Baja California: la SW a 16 m y la SE a 37 m; el Viaducto: la SW a 8 m y la SE a 30 m). En el corte con la SE los rótulos siguen de una hoja a la otra: ZACA|TE|CAS, QUE|RETA|RO, SAN LUIS|POTOSI. Un agente de modelo más barato propuso 22 puntos; se revisó cada uno contra su recorte y contra la geometría OSM del repositorio y se quedaron 17. Se descartaron Jalisco con Observatorio y Parque Lira con Agustín Vicente Eguía (la calle de hoy se movió unos 35 m), Insurgentes con Viaducto y Chilpancingo con Viaducto (el cruce de hoy no corresponde al dibujado) y Monterrey con Viaducto (calle sin rótulo, canal doble). Se agregaron Gabriel Mancera con Eugenia y con Félix Cuevas, en Del Valle.",
+   "error": "Dejando fuera un punto de control y prediciéndolo con los demás: con los puntos de control solos, de 4 a 25 m, mediana 18 m; con los empalmes, de 4 a 49 m, mediana 16 m (Insurgentes con Yucatán sube a 48 m porque ahí la NW queda hasta 90 m al poniente). Sin puntos al poniente del pixel x 7700 de la hoja girada (orilla poniente de Tacubaya) ni al sur del Río Mixcoac (Mixcoac pueblo): en esas orillas del recorte el error no está medido.",
+   "control_points": [
+    {
+     "nombre": "Calle Parque Lira con Calle del Observatorio (hoy Av. Parque Lira con Av. Observatorio)",
+     "px": [
+      1975,
+      3595
+     ],
+     "lonlat": [
+      -99.187739,
+      19.403893
+     ],
+     "error_sin_este_punto_m": 22,
+     "confianza": "alta",
+     "nota": "Cruce legible: rótulo 'C. del Observatorio' (E-O) y 'Calle Parque Lira' (diagonal NO-SE, junto a Plaza Cartagena). Centros de calle leídos en el recorte; la línea OSM de Parque Lira queda unos 15 px al este de la calle dibujada.",
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Av. Jalisco con Calle Gdor. Agustín Vicente Eguía (hoy Av. Jalisco con Calle Gobernador Agustín Vicente Eguía)",
+     "px": [
+      1430,
+      3163
+     ],
+     "lonlat": [
+      -99.18433,
+      19.40782
+     ],
+     "error_sin_este_punto_m": 32,
+     "confianza": "media",
+     "nota": "Cruce de la diagonal (Jalisco, continúa hacia Plaza Cartagena) con la calle Gdor. Agustín V. Eguía (rótulo legible). Ahí confluyen en OSM también Revolución y Benjamín Franklin, la identidad exacta de la diagonal es por continuidad con el rótulo 'Av. Jalisco' más al sur.",
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Av. de la Revolución con Río de la Piedad (hoy Av. Revolución con Viaducto Miguel Alemán)",
+     "px": [
+      2476,
+      3227
+     ],
+     "lonlat": [
+      -99.18491,
+      19.399956
+     ],
+     "error_sin_este_punto_m": 16,
+     "confianza": "media",
+     "nota": "Calle N-S (Av. de la Revolución, rótulo en tramos al sur) cruza el canal Río de la Piedad. Se usó el cruce OSM único con Viaducto. Pixel: eje de calle con eje del canal.",
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Calle Patriotismo con Río de la Piedad (hoy Av. Patriotismo con Viaducto Miguel Alemán)",
+     "px": [
+      2515,
+      2645
+     ],
+     "lonlat": [
+      -99.180143,
+      19.399654
+     ],
+     "error_sin_este_punto_m": 25,
+     "confianza": "media",
+     "nota": "Calle N-S con rótulo 'Patriotismo' más al norte y 'Cerr. Patriotismo' junto al cruce, cruza el canal. Lonlat es el promedio de las dos calzadas del Viaducto en OSM. Pixel: eje de calle con eje del canal (no con la ribera).",
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Av. Nuevo León con Calle Baja California (hoy Av. Nuevo León con Av. Baja California)",
+     "px": [
+      1668,
+      1592
+     ],
+     "lonlat": [
+      -99.171762,
+      19.40583
+     ],
+     "error_sin_este_punto_m": 10,
+     "confianza": "media",
+     "nota": "Cruce de la avenida Nuevo León (diagonal casi N-S) con la calle Baja California (rótulo 'Calle del Baja California' al oeste). Ambas líneas OSM coinciden con las calles dibujadas, residuo moderado.",
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Av. de los Insurgentes con Calle Baja California (hoy Av. Insurgentes Sur con Av. Baja California)",
+     "px": [
+      1656,
+      1193
+     ],
+     "lonlat": [
+      -99.16853,
+      19.40591
+     ],
+     "error_sin_este_punto_m": 15,
+     "confianza": "media",
+     "nota": "Cruce de la diagonal de los Insurgentes con la calle Baja California (misma calle del punto P09, E-O). Rótulos de Insurgentes en la diagonal más al norte. Cruce limpio de cuatro brazos.",
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Av. de los Insurgentes con Av. Yucatán (hoy Av. Insurgentes Sur con Av. Yucatán)",
+     "px": [
+      362,
+      882
+     ],
+     "lonlat": [
+      -99.1654,
+      19.41554
+     ],
+     "error_sin_este_punto_m": 49,
+     "confianza": "media",
+     "nota": "Estrella de seis brazos: Insurgentes (casi N-S) con Av. Yucatán (rótulo 'Avenida Yucatán' en la diagonal NO-SE), en la parte superior de la hoja. Las líneas OSM pasan unos 25 m al este del centro de la estrella dibujada.",
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Av. Yucatán con calle N-S sin rótulo legible (hoy Av. Yucatán con Av. Monterrey o Av. Querétaro)",
+     "px": [
+      532,
+      597
+     ],
+     "lonlat": [
+      -99.16328,
+      19.41426
+     ],
+     "error_sin_este_punto_m": 13,
+     "confianza": "media",
+     "nota": "Cruce de la diagonal Av. Yucatán (rótulo legible) con una calle N-S sin rótulo en el recorte, que OSM nombra Monterrey (y Querétaro en el mismo nodo). Identidad de la calle N-S por geometría y continuidad, sin rótulo.",
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Av. Mazatlán con Calle Juan Escutia (hoy Av. Mazatlán con Calle Juan Escutia)",
+     "px": [
+      400,
+      2211
+     ],
+     "lonlat": [
+      -99.176345,
+      19.415595
+     ],
+     "error_sin_este_punto_m": 18,
+     "confianza": "alta",
+     "nota": "Rótulos legibles 'Mazatlán' (N-S) y 'Juan' 'Escutia' en la diagonal NO-SE. Cruce limpio, residuo bajo. Está a y cerca de 400, útil para el empalme con la hoja norte.",
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Calle Baja California (rótulo California) con calle N-S sin rótulo legible (hoy Av. Baja California con Av. Monterrey)",
+     "px": [
+      1580,
+      310
+     ],
+     "lonlat": [
+      -99.1612,
+      19.40627
+     ],
+     "error_sin_este_punto_m": 19,
+     "confianza": "media",
+     "nota": "Calle E-O rotulada 'California' (Baja California) cruza una calle N-S sin rótulo legible que OSM nombra Monterrey. Cerca del borde derecho de la hoja. Identidad de la N-S por geometría.",
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Calle Amores con Calle Xola (hoy Calle Amores con Calle Xola)",
+     "px": [
+      2866,
+      533
+     ],
+     "lonlat": [
+      -99.163245,
+      19.39673
+     ],
+     "error_sin_este_punto_m": 16,
+     "confianza": "media",
+     "nota": "Rótulos legibles 'Amores' (N-S) y 'Xola' (E-O). Cruce de cuatro brazos. La línea OSM de Amores queda unos 20 m al este de la calle dibujada.",
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Av. de los Insurgentes con Av. Colonia del Valle (hoy Av. Insurgentes Sur con Av. Colonia del Valle)",
+     "px": [
+      4256,
+      1943
+     ],
+     "lonlat": [
+      -99.17488,
+      19.38613
+     ],
+     "error_sin_este_punto_m": 12,
+     "confianza": "alta",
+     "nota": "Rótulos legibles 'Av. Colonia del Valle' (E-O) y avenida de los Insurgentes (diagonal ancha, rótulo parcial 'AVE'). Cruce limpio.",
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Calle Tinto Retto con avenida diagonal sin rótulo en este tramo (hoy Calle Tintoreto con Av. Patriotismo)",
+     "px": [
+      4560,
+      3002
+     ],
+     "lonlat": [
+      -99.183595,
+      19.3839
+     ],
+     "error_sin_este_punto_m": 15,
+     "confianza": "media",
+     "nota": "La calle rotulada 'Tinto Retto' (E-O inclinada) termina en la avenida N-S inclinada que continúa hasta el canal de Becerra y corresponde a Patriotismo; sin rótulo de Patriotismo en este tramo. Identidad por continuidad con P18.",
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Av. Patriotismo (sin rótulo en este tramo) con canal del Río de Becerra (hoy Av. Patriotismo con Viaducto Río Becerra)",
+     "px": [
+      4390,
+      2944
+     ],
+     "lonlat": [
+      -99.183039,
+      19.385323
+     ],
+     "error_sin_este_punto_m": 14,
+     "confianza": "media",
+     "nota": "Avenida N-S inclinada (Patriotismo) cruza el canal que viene del Río de Becerra y gira al norte. Cruce limpio, pero sin rótulo de la avenida en el tramo. Pixel: eje de avenida con eje del canal.",
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Av. de los Insurgentes con Calle Extremadura, que al este del cruce se rotula Félix Cuevas (hoy Av. Insurgentes Sur con Calle Extremadura)",
+     "px": [
+      5893,
+      2391
+     ],
+     "lonlat": [
+      -99.179,
+      19.373727
+     ],
+     "error_sin_este_punto_m": 24,
+     "confianza": "alta",
+     "nota": "Rótulo legible 'Extremadura' al oeste del cruce y 'Félix Cuevas' al este. La avenida ancha N-S es Insurgentes por continuidad con la diagonal rotulada más al norte. Residuo muy bajo.",
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Av. de la Revolución con Calle de los Molinos (hoy Av. Revolución con Calle Molinos)",
+     "px": [
+      6060,
+      3515
+     ],
+     "lonlat": [
+      -99.188115,
+      19.372575
+     ],
+     "error_sin_este_punto_m": 15,
+     "confianza": "alta",
+     "nota": "Rótulos legibles 'Molinos de los' (Calle de los Molinos, E-O junto al canal). La avenida N-S es Revolución por continuidad con el rótulo 'Av. de la Revolución' al norte. Residuo bajo. En OSM hay otra línea (Patriotismo) unos 100 m al este que se descartó.",
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Av. de los Insurgentes con Río Mixcoac, canal que pasa a Río Churubusco (hoy Av. Insurgentes Sur con Av. Río Mixcoac)",
+     "px": [
+      6644,
+      2619
+     ],
+     "lonlat": [
+      -99.180872,
+      19.36788
+     ],
+     "error_sin_este_punto_m": 17,
+     "confianza": "media",
+     "nota": "Avenida ancha N-S (Insurgentes por continuidad) cruza el canal rotulado 'Rubusco' (Churubusco). OSM tiene aquí una glorieta y dos calzadas, se usó el promedio de los dos cruces con Río Mixcoac.",
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Calle Gabriel Mancera con Calle Eugenia (hoy Calle Gabriel Mancera con Av. Eugenia)",
+     "px": [
+      4164,
+      625
+     ],
+     "lonlat": [
+      -99.16417,
+      19.3867
+     ],
+     "error_sin_este_punto_m": 4,
+     "confianza": "media",
+     "nota": "Rótulo EUGENIA en la calle oriente-poniente; la calle norte-sur lleva el final del rótulo (…RA) al sur del cruce y sigue hasta la Cda. Mancera junto a la glorieta. Cruce leído en el centro de las cuatro esquinas.",
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Calle Gabriel Mancera con Calle Félix Cuevas (hoy Calle Gabriel Mancera con Av. Félix Cuevas)",
+     "px": [
+      6148,
+      1038
+     ],
+     "lonlat": [
+      -99.16795,
+      19.37133
+     ],
+     "error_sin_este_punto_m": 29,
+     "confianza": "alta",
+     "nota": "Rótulos FELIX CUEVAS (oriente-poniente) y MANCERA (norte-sur) junto al cruce. Cruce leído en el centro de las cuatro esquinas.",
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Empalme con hoja NW, columna 7300",
+     "px": [
+      95,
+      3995
+     ],
+     "lonlat": [
+      -99.19086,
+      19.418583
+     ],
+     "error_sin_este_punto_m": 4,
+     "tipo": "empalme",
+     "px_hoja_NW_girada": [
+      7300,
+      8318
+     ],
+     "fuente": "punto del corte entre las hojas NW y SW; coordenada calculada con la hoja NW (ya publicada) en la columna equivalente de su borde sur"
+    },
+    {
+     "nombre": "Empalme con hoja NW, columna 8100",
+     "px": [
+      95,
+      3195
+     ],
+     "lonlat": [
+      -99.184365,
+      19.418408
+     ],
+     "error_sin_este_punto_m": 11,
+     "tipo": "empalme",
+     "px_hoja_NW_girada": [
+      8100,
+      8318
+     ],
+     "fuente": "punto del corte entre las hojas NW y SW; coordenada calculada con la hoja NW (ya publicada) en la columna equivalente de su borde sur"
+    },
+    {
+     "nombre": "Empalme con hoja NW, columna 8900",
+     "px": [
+      95,
+      2395
+     ],
+     "lonlat": [
+      -99.178019,
+      19.418145
+     ],
+     "error_sin_este_punto_m": 9,
+     "tipo": "empalme",
+     "px_hoja_NW_girada": [
+      8900,
+      8318
+     ],
+     "fuente": "punto del corte entre las hojas NW y SW; coordenada calculada con la hoja NW (ya publicada) en la columna equivalente de su borde sur"
+    },
+    {
+     "nombre": "Empalme con hoja NW, columna 9700",
+     "px": [
+      95,
+      1595
+     ],
+     "lonlat": [
+      -99.17175,
+      19.417844
+     ],
+     "error_sin_este_punto_m": 18,
+     "tipo": "empalme",
+     "px_hoja_NW_girada": [
+      9700,
+      8318
+     ],
+     "fuente": "punto del corte entre las hojas NW y SW; coordenada calculada con la hoja NW (ya publicada) en la columna equivalente de su borde sur"
+    },
+    {
+     "nombre": "Empalme con hoja NW, columna 10500",
+     "px": [
+      95,
+      795
+     ],
+     "lonlat": [
+      -99.165449,
+      19.417591
+     ],
+     "error_sin_este_punto_m": 31,
+     "tipo": "empalme",
+     "px_hoja_NW_girada": [
+      10500,
+      8318
+     ],
+     "fuente": "punto del corte entre las hojas NW y SW; coordenada calculada con la hoja NW (ya publicada) en la columna equivalente de su borde sur"
+    },
+    {
+     "nombre": "Empalme con hoja NW, columna 10900",
+     "px": [
+      95,
+      395
+     ],
+     "lonlat": [
+      -99.162269,
+      19.417486
+     ],
+     "error_sin_este_punto_m": 49,
+     "tipo": "empalme",
+     "px_hoja_NW_girada": [
+      10900,
+      8318
+     ],
+     "fuente": "punto del corte entre las hojas NW y SW; coordenada calculada con la hoja NW (ya publicada) en la columna equivalente de su borde sur"
+    },
+    {
+     "nombre": "Empalme con hoja SE, fila 150",
+     "px": [
+      150,
+      86
+     ],
+     "lonlat": [
+      -99.158831,
+      19.41751
+     ],
+     "error_sin_este_punto_m": 39,
+     "tipo": "empalme",
+     "fuente": "punto del corte entre las hojas SW y SE; coordenada calculada con la hoja SE (ya publicada) en la fila equivalente de su borde poniente, buscada por correlación de las calles que cruzan el corte"
+    },
+    {
+     "nombre": "Empalme con hoja SE, fila 400",
+     "px": [
+      400,
+      86
+     ],
+     "lonlat": [
+      -99.1589,
+      19.415635
+     ],
+     "error_sin_este_punto_m": 3,
+     "tipo": "empalme",
+     "fuente": "punto del corte entre las hojas SW y SE; coordenada calculada con la hoja SE (ya publicada) en la fila equivalente de su borde poniente, buscada por correlación de las calles que cruzan el corte"
+    },
+    {
+     "nombre": "Empalme con hoja SE, fila 650",
+     "px": [
+      650,
+      86
+     ],
+     "lonlat": [
+      -99.15897,
+      19.41373
+     ],
+     "error_sin_este_punto_m": 1,
+     "tipo": "empalme",
+     "fuente": "punto del corte entre las hojas SW y SE; coordenada calculada con la hoja SE (ya publicada) en la fila equivalente de su borde poniente, buscada por correlación de las calles que cruzan el corte"
+    },
+    {
+     "nombre": "Empalme con hoja SE, fila 900",
+     "px": [
+      900,
+      86
+     ],
+     "lonlat": [
+      -99.159043,
+      19.411784
+     ],
+     "error_sin_este_punto_m": 3,
+     "tipo": "empalme",
+     "fuente": "punto del corte entre las hojas SW y SE; coordenada calculada con la hoja SE (ya publicada) en la fila equivalente de su borde poniente, buscada por correlación de las calles que cruzan el corte"
+    },
+    {
+     "nombre": "Empalme con hoja SE, fila 1400",
+     "px": [
+      1400,
+      86
+     ],
+     "lonlat": [
+      -99.1592,
+      19.407875
+     ],
+     "error_sin_este_punto_m": 9,
+     "tipo": "empalme",
+     "fuente": "punto del corte entre las hojas SW y SE; coordenada calculada con la hoja SE (ya publicada) en la fila equivalente de su borde poniente, buscada por correlación de las calles que cruzan el corte"
+    },
+    {
+     "nombre": "Empalme con hoja SE, fila 1900",
+     "px": [
+      1900,
+      86
+     ],
+     "lonlat": [
+      -99.159341,
+      19.404063
+     ],
+     "error_sin_este_punto_m": 5,
+     "tipo": "empalme",
+     "fuente": "punto del corte entre las hojas SW y SE; coordenada calculada con la hoja SE (ya publicada) en la fila equivalente de su borde poniente, buscada por correlación de las calles que cruzan el corte"
+    },
+    {
+     "nombre": "Empalme con hoja SE, fila 2300",
+     "px": [
+      2300,
+      86
+     ],
+     "lonlat": [
+      -99.159388,
+      19.401232
+     ],
+     "error_sin_este_punto_m": 19,
+     "tipo": "empalme",
+     "fuente": "punto del corte entre las hojas SW y SE; coordenada calculada con la hoja SE (ya publicada) en la fila equivalente de su borde poniente, buscada por correlación de las calles que cruzan el corte"
+    }
+   ]
   }
  ]
 }
