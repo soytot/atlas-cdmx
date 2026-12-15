@@ -139,7 +139,7 @@ const RoadsLayer=L.Layer.extend({
     const X=lon=>(lon+180)*sc-o.x-tl.x,Y=lat=>lat2y(lat)-o.y-tl.y;
     const groups=[[],[],[],[]]; // sin fechar, polanco, fechadas, recientes
     for(const r of ROADS){const bb=r.bbox;if(bb[2]<W||bb[0]>E||bb[3]<S||bb[1]>N)continue;const y=r.p.year;
-      if(r.pol){if(!showPol||!y||y>cur||z<13)continue;groups[1].push(r);continue}
+      if(r.pol){if(!showPol||z<13)continue;if(!y){if(showSin)groups[0].push(r);continue}if(y>cur)continue;groups[1].push(r);continue}
       if(!y){if(showSin&&z>=12)groups[0].push(r);continue}
       if(y>cur)continue;groups[cur-y<3?3:2].push(r)}
     const stroke=(r,col,w,al)=>{ctx.strokeStyle=col;ctx.lineWidth=w;ctx.globalAlpha=al;ctx.beginPath();for(const a of r.lines){ctx.moveTo(X(a[0]),Y(a[1]));for(let i=2;i<a.length;i+=2)ctx.lineTo(X(a[i]),Y(a[i+1]))}ctx.stroke()};
@@ -153,7 +153,7 @@ const RoadsLayer=L.Layer.extend({
 const roads=new RoadsLayer();
 function pickRoad(latlng){if(!roads._X)return null;const m=map,pt=m.latLngToContainerPoint(latlng);let best=null,bd=10;const z=m.getZoom();const d=0.02;const lon=latlng.lng,lat=latlng.lat;
   for(const r of ROADS){const bb=r.bbox;if(bb[2]<lon-d||bb[0]>lon+d||bb[3]<lat-d||bb[1]>lat+d)continue;const y=r.p.year;
-    if(r.pol){if(!$('tgPol').checked||!y||y>cur||z<13)continue}else if(!y){if(!$('tgSin').checked)continue}else if(y>cur)continue;
+    if(r.pol){if(!$('tgPol').checked||z<13||(y?y>cur:!$('tgSin').checked))continue}else if(!y){if(!$('tgSin').checked)continue}else if(y>cur)continue;
     for(const a of r.lines){for(let i=2;i<a.length;i+=2){const x1=roads._X(a[i-2]),y1=roads._Y(a[i-1]),x2=roads._X(a[i]),y2=roads._Y(a[i+1]);const dx=x2-x1,dy=y2-y1,l2=dx*dx+dy*dy;let t=l2?((pt.x-x1)*dx+(pt.y-y1)*dy)/l2:0;t=Math.max(0,Math.min(1,t));const dd=Math.hypot(pt.x-(x1+t*dx),pt.y-(y1+t*dy));if(dd<bd){bd=dd;best=r}}}}
   return best}
 map.on('click',e=>{const r=pickRoad(e.latlng);if(r)ficha(r.p)});
