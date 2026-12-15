@@ -7,21 +7,21 @@
    "file": "data/plano_1929_nw.webp",
    "bounds": [
     [
-     19.41708271823453,
-     -99.24549623913745
+     19.417287459629296,
+     -99.24568704506802
     ],
     [
-     19.47756804441479,
-     -99.15731661154894
+     19.477355089647315,
+     -99.1570501580268
     ]
    ],
    "size": [
-    6171,
-    4489
+    6203,
+    4458
    ],
    "m_por_pixel": 1.5,
-   "metodo": "Thin plate spline sobre 14 puntos de control (pixel de la imagen IIIF completa, 8416 x 11334, que viene girada con el poniente arriba; coordenadas actuales tomadas de la geometría de OpenStreetMap del repositorio). Reproyectada norte arriba en Web Mercator, transparente fuera del marco de la hoja. No se usó una transformación afín porque Lomas de Chapultepec está dibujada con otra escala y otro giro que el resto de la hoja.",
-   "error": "Dejando fuera un punto y prediciéndolo con los otros 13: de 6 a 65 m, mediana 38 m. Sin puntos de control al norponiente (Tacuba, Sotelo) ni en el borde poniente.",
+   "metodo": "Thin plate spline sobre puntos de control (pixel de la imagen IIIF completa, 8416 x 11334, que viene girada con el poniente arriba) más puntos de empalme en el corte con la hoja NE. Reproyectada norte arriba en Web Mercator, transparente fuera del marco. No se usó transformación afín porque Lomas de Chapultepec está dibujada con otra escala y otro giro que el resto de la hoja. El 14 dic 2026 se quitó el punto Reforma con Insurgentes: está a 45 px del corte y era el que más chocaba con la hoja NE (134 m).",
+   "error": "Dejando fuera un punto de control y prediciéndolo con los demás: de 4 a 66 m, mediana 23 m. Sin puntos de control al norponiente (Tacuba, Sotelo) ni en el borde poniente.",
    "control_points": [
     {
      "nombre": "Columna de la Independencia",
@@ -30,22 +30,11 @@
       10150
      ],
      "lonlat": [
-      -99.1677,
-      19.427
+      -99.167675,
+      19.426983
      ],
-     "error_sin_este_punto_m": 16
-    },
-    {
-     "nombre": "Paseo de la Reforma con Insurgentes (glorieta)",
-     "px": [
-      1903,
-      11200
-     ],
-     "lonlat": [
-      -99.15968,
-      19.43079
-     ],
-     "error_sin_este_punto_m": 63
+     "error_sin_este_punto_m": 23,
+     "fuente": "centro entre Reforma x Rio Tiber y Reforma x Florencia (OSM del repositorio)"
     },
     {
      "nombre": "Lago Victoria con Av. Amado Ramírez (hoy Ejército Nacional)",
@@ -57,7 +46,8 @@
       -99.19376,
       19.43803
      ],
-     "error_sin_este_punto_m": 44
+     "error_sin_este_punto_m": 44,
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
     },
     {
      "nombre": "Av. Amado Ramírez con Calzada de Chapultepec a Popotla (hoy Ejército Nacional con Mariano Escobedo)",
@@ -69,7 +59,8 @@
       -99.183461,
       19.437408
      ],
-     "error_sin_este_punto_m": 65
+     "error_sin_este_punto_m": 66,
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
     },
     {
      "nombre": "Río Consulado con Calzada México Tacuba",
@@ -81,7 +72,8 @@
       -99.16575,
       19.44365
      ],
-     "error_sin_este_punto_m": 42
+     "error_sin_este_punto_m": 4,
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
     },
     {
      "nombre": "Río Consulado con Calzada de los Gallos",
@@ -93,7 +85,8 @@
       -99.16394,
       19.45583
      ],
-     "error_sin_este_punto_m": 33
+     "error_sin_este_punto_m": 41,
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
     },
     {
      "nombre": "Lomas: Paseo de la Reforma con Montes Everest",
@@ -105,7 +98,8 @@
       -99.21445,
       19.423441
      ],
-     "error_sin_este_punto_m": 6
+     "error_sin_este_punto_m": 8,
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
     },
     {
      "nombre": "Lomas: Paseo de la Reforma con Montes Altai",
@@ -117,7 +111,8 @@
       -99.208935,
       19.424878
      ],
-     "error_sin_este_punto_m": 20
+     "error_sin_este_punto_m": 20,
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
     },
     {
      "nombre": "Lomas: Av. de los Pirineos con Montes Everest",
@@ -129,7 +124,8 @@
       -99.214485,
       19.42128
      ],
-     "error_sin_este_punto_m": 18
+     "error_sin_este_punto_m": 20,
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
     },
     {
      "nombre": "Castillo de Chapultepec (centro del edificio)",
@@ -138,10 +134,11 @@
       8350
      ],
      "lonlat": [
-      -99.1819,
-      19.4204
+      -99.182228,
+      19.420458
      ],
-     "error_sin_este_punto_m": 42
+     "error_sin_este_punto_m": 54,
+     "fuente": "latlong.net, Chapultepec Castle"
     },
     {
      "nombre": "Vía de los FF.CC. Nacionales con Calzada de Chapultepec a Popotla (hoy Marina Nacional con Mariano Escobedo)",
@@ -153,7 +150,8 @@
       -99.18245,
       19.4482
      ],
-     "error_sin_este_punto_m": 10
+     "error_sin_este_punto_m": 5,
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
     },
     {
      "nombre": "Lomas: Paseo de la Reforma con Av. El Prado Norte",
@@ -165,7 +163,8 @@
       -99.205872,
       19.426909
      ],
-     "error_sin_este_punto_m": 18
+     "error_sin_este_punto_m": 19,
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
     },
     {
      "nombre": "Calzada de Legaria con Río San Joaquín",
@@ -177,7 +176,8 @@
       -99.20599,
       19.44781
      ],
-     "error_sin_este_punto_m": 50
+     "error_sin_este_punto_m": 47,
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
     },
     {
      "nombre": "Laguna de Mayrán con vía de los FF.CC. Nacionales (hoy Marina Nacional)",
@@ -189,17 +189,402 @@
       -99.176222,
       19.440723
      ],
-     "error_sin_este_punto_m": 46
+     "error_sin_este_punto_m": 43,
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Empalme con hoja NE, fila 5277",
+     "tipo": "empalme",
+     "px": [
+      3138,
+      11245
+     ],
+     "lonlat": [
+      -99.157934,
+      19.440447
+     ],
+     "fuente": "punto del corte entre las hojas NW y NE; coordenada calculada con la otra hoja o con el promedio de las dos"
+    },
+    {
+     "nombre": "Empalme con hoja NE, fila 6400",
+     "tipo": "empalme",
+     "px": [
+      2015,
+      11245
+     ],
+     "lonlat": [
+      -99.158378,
+      19.431988
+     ],
+     "fuente": "punto del corte entre las hojas NW y NE; coordenada calculada con la otra hoja o con el promedio de las dos"
+    },
+    {
+     "nombre": "Empalme con hoja NE, fila 7400",
+     "tipo": "empalme",
+     "px": [
+      1015,
+      11245
+     ],
+     "lonlat": [
+      -99.159003,
+      19.424394
+     ],
+     "fuente": "punto del corte entre las hojas NW y NE; coordenada calculada con la otra hoja o con el promedio de las dos"
+    },
+    {
+     "nombre": "Empalme con hoja NE, fila 8150",
+     "tipo": "empalme",
+     "px": [
+      265,
+      11245
+     ],
+     "lonlat": [
+      -99.159427,
+      19.418676
+     ],
+     "fuente": "punto del corte entre las hojas NW y NE; coordenada calculada con la otra hoja o con el promedio de las dos"
+    }
+   ]
+  },
+  {
+   "id": "NE",
+   "iiif": "https://cdm16022.contentdm.oclc.org/iiif/2/p16022coll205:687",
+   "nota": "copia de mayor resolución (10804 x 8328) de la misma hoja que p16022coll205:691",
+   "file": "data/plano_1929_ne.webp",
+   "bounds": [
+    [
+     19.414684225741077,
+     -99.15936668914803
+    ],
+    [
+     19.475897921683853,
+     -99.07021538522245
+    ]
+   ],
+   "size": [
+    6239,
+    4543
+   ],
+   "m_por_pixel": 1.5,
+   "metodo": "Thin plate spline sobre puntos de control (pixel de la imagen IIIF completa, ya viene con el norte arriba) más puntos de empalme en el corte con la hoja NW. Reproyectada en Web Mercator, transparente fuera del marco. Los cortes de las dos hojas coinciden fila a fila (el Río Consulado, San Cosme, Reforma y el rótulo AMA|DO NERVO siguen de una hoja a la otra); sin empalme quedaba una franja vacía de hasta 300 m en el norte.",
+   "error": "Dejando fuera un punto de control y prediciéndolo con los demás: de 10 a 87 m, mediana 21 m. Los puntos más débiles son los del Gran Canal (solo hay dos al oriente) y Guerrero con Mosqueta. Sin puntos de control en el sureste (Balbuena, Puerto Central Aéreo).",
+   "control_points": [
+    {
+     "nombre": "Paseo de la Reforma con Av. Juárez y Bucareli (glorieta del Caballito)",
+     "px": [
+      1159,
+      5883
+     ],
+     "lonlat": [
+      -99.1497,
+      19.4354
+     ],
+     "error_sin_este_punto_m": 18,
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Av. Juárez con San Juan de Letrán (hoy Eje Central)",
+     "px": [
+      2265,
+      6028
+     ],
+     "lonlat": [
+      -99.14085,
+      19.43424
+     ],
+     "error_sin_este_punto_m": 38,
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Av. Hidalgo con San Juan de Letrán (hoy Eje Central)",
+     "px": [
+      2301,
+      5730
+     ],
+     "lonlat": [
+      -99.14057,
+      19.436175
+     ],
+     "error_sin_este_punto_m": 44,
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Arcos de Belem con San Juan de Letrán (Salto del Agua)",
+     "px": [
+      2184,
+      6975
+     ],
+     "lonlat": [
+      -99.14204,
+      19.42675
+     ],
+     "error_sin_este_punto_m": 16,
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Guerrero con Mosqueta",
+     "px": [
+      1387,
+      4614
+     ],
+     "lonlat": [
+      -99.14738,
+      19.445325
+     ],
+     "error_sin_este_punto_m": 62,
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Gran Canal del Desagüe con Río Consulado (centro del canal entre las dos avenidas actuales)",
+     "px": [
+      6983,
+      3721
+     ],
+     "lonlat": [
+      -99.10142,
+      19.45022
+     ],
+     "error_sin_este_punto_m": 87,
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Calzada de los Misterios con Río Consulado",
+     "px": [
+      3775,
+      2383
+     ],
+     "lonlat": [
+      -99.12758,
+      19.4616
+     ],
+     "error_sin_este_punto_m": 22,
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Calzada de Guadalupe con Río Consulado",
+     "px": [
+      3938,
+      2412
+     ],
+     "lonlat": [
+      -99.1264,
+      19.46117
+     ],
+     "error_sin_este_punto_m": 17,
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Vía del F.C. de Hidalgo (hoy Av. Ferrocarril Hidalgo) con Río Consulado",
+     "px": [
+      4465,
+      2578
+     ],
+     "lonlat": [
+      -99.1223,
+      19.45977
+     ],
+     "error_sin_este_punto_m": 27,
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Pino Suárez con San Miguel (hoy Izazaga)",
+     "px": [
+      3346,
+      7034
+     ],
+     "lonlat": [
+      -99.133035,
+      19.425935
+     ],
+     "error_sin_este_punto_m": 10,
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Bucareli con Av. Chapultepec",
+     "px": [
+      759,
+      7165
+     ],
+     "lonlat": [
+      -99.15367,
+      19.42592
+     ],
+     "error_sin_este_punto_m": 12,
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Glorieta de Colón (Reforma con Av. Morelos)",
+     "px": [
+      563,
+      6211
+     ],
+     "lonlat": [
+      -99.154307,
+      19.43328
+     ],
+     "error_sin_este_punto_m": 27,
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Plaza de la República (centro del edificio; hoy Monumento a la Revolución)",
+     "px": [
+      549,
+      5810
+     ],
+     "lonlat": [
+      -99.15431,
+      19.436125
+     ],
+     "error_sin_este_punto_m": 17,
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Balderas con Av. Juárez",
+     "px": [
+      1448,
+      5909
+     ],
+     "lonlat": [
+      -99.14735,
+      19.43524
+     ],
+     "error_sin_este_punto_m": 13,
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Balderas con Arcos de Belem",
+     "px": [
+      1347,
+      6942
+     ],
+     "lonlat": [
+      -99.14884,
+      19.42723
+     ],
+     "error_sin_este_punto_m": 20,
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Canal del Norte con Gran Canal (hoy Canal del Norte con Transvaal)",
+     "px": [
+      6861,
+      4112
+     ],
+     "lonlat": [
+      -99.10339,
+      19.44734
+     ],
+     "error_sin_este_punto_m": 77,
+     "fuente": "cruce de calles en la geometría OSM del repositorio"
+    },
+    {
+     "nombre": "Empalme con hoja NW, fila 900",
+     "tipo": "empalme",
+     "px": [
+      100,
+      900
+     ],
+     "lonlat": [
+      -99.157182,
+      19.473086
+     ],
+     "fuente": "punto del corte entre las hojas NW y NE; coordenada calculada con la otra hoja o con el promedio de las dos"
+    },
+    {
+     "nombre": "Empalme con hoja NW, fila 2140",
+     "tipo": "empalme",
+     "px": [
+      100,
+      2140
+     ],
+     "lonlat": [
+      -99.157508,
+      19.463815
+     ],
+     "fuente": "punto del corte entre las hojas NW y NE; coordenada calculada con la otra hoja o con el promedio de las dos"
+    },
+    {
+     "nombre": "Empalme con hoja NW, fila 3300",
+     "tipo": "empalme",
+     "px": [
+      100,
+      3300
+     ],
+     "lonlat": [
+      -99.157735,
+      19.455176
+     ],
+     "fuente": "punto del corte entre las hojas NW y NE; coordenada calculada con la otra hoja o con el promedio de las dos"
+    },
+    {
+     "nombre": "Empalme con hoja NW, fila 4300",
+     "tipo": "empalme",
+     "px": [
+      100,
+      4300
+     ],
+     "lonlat": [
+      -99.157832,
+      19.447753
+     ],
+     "fuente": "punto del corte entre las hojas NW y NE; coordenada calculada con la otra hoja o con el promedio de las dos"
+    },
+    {
+     "nombre": "Empalme con hoja NW, fila 5277",
+     "tipo": "empalme",
+     "px": [
+      100,
+      5277
+     ],
+     "lonlat": [
+      -99.157934,
+      19.440447
+     ],
+     "fuente": "punto del corte entre las hojas NW y NE; coordenada calculada con la otra hoja o con el promedio de las dos"
+    },
+    {
+     "nombre": "Empalme con hoja NW, fila 6400",
+     "tipo": "empalme",
+     "px": [
+      100,
+      6400
+     ],
+     "lonlat": [
+      -99.158378,
+      19.431988
+     ],
+     "fuente": "punto del corte entre las hojas NW y NE; coordenada calculada con la otra hoja o con el promedio de las dos"
+    },
+    {
+     "nombre": "Empalme con hoja NW, fila 7400",
+     "tipo": "empalme",
+     "px": [
+      100,
+      7400
+     ],
+     "lonlat": [
+      -99.159003,
+      19.424394
+     ],
+     "fuente": "punto del corte entre las hojas NW y NE; coordenada calculada con la otra hoja o con el promedio de las dos"
+    },
+    {
+     "nombre": "Empalme con hoja NW, fila 8150",
+     "tipo": "empalme",
+     "px": [
+      100,
+      8150
+     ],
+     "lonlat": [
+      -99.159427,
+      19.418676
+     ],
+     "fuente": "punto del corte entre las hojas NW y NE; coordenada calculada con la otra hoja o con el promedio de las dos"
     }
    ]
   }
  ],
  "hojas_pendientes": [
-  {
-   "id": "NE",
-   "iiif": "https://cdm16022.contentdm.oclc.org/iiif/2/p16022coll205:691",
-   "nota": "otra copia: p16022coll205:687"
-  },
   {
    "id": "SE",
    "iiif": "https://cdm16022.contentdm.oclc.org/iiif/2/p16022coll205:690",
