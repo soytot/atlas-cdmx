@@ -68,17 +68,17 @@ label.t{display:flex;gap:6px;align-items:center;font-size:13px;color:var(--ink-2
     <span><i style="background:var(--estatal)"></i>abierta por el DDF o el Estado</span>
     <span><i style="background:var(--rapida)"></i>vía rápida o eje</span>
     <span><i style="background:var(--sin)"></i>sin fechar todavía (red actual)</span>
-    <span><i style="background:#d9c27a;height:10px;opacity:.6"></i>mancha urbana al año (1911, 1990, 2000, 2014)</span>
+    <span><i style="background:#d9c27a;height:10px;opacity:.6"></i>mancha urbana al año (1911, 1930, 1990, 2000 y 2014)</span>
     <span><i style="width:12px;height:12px;border-radius:50%;background:#7d6a9c"></i>colonia: lujo <i style="width:12px;height:12px;border-radius:50%;background:#b98a2c"></i> clase media <i style="width:12px;height:12px;border-radius:50%;background:#a3382b"></i> popular <i style="width:12px;height:12px;border-radius:50%;background:#2a5e7c"></i> Estado <i style="width:12px;height:12px;border-radius:50%;background:#5c6670"></i> industria</span>
   </div>
   <label class="t"><input type="checkbox" id="tgPlano"> plano de 1911 (Compañía Litográfica) <input type="range" id="opPlano" min="0" max="100" value="70" style="width:70px" aria-label="Opacidad del plano"></label>
   <label class="t"><input type="checkbox" id="tgP29"> plano de 1929 (Catastro del DDF) <input type="range" id="opP29" min="0" max="100" value="70" style="width:70px" aria-label="Opacidad del plano de 1929"></label>
-  <label class="t"><input type="checkbox" id="tgMancha" checked> mancha urbana (1911, 1990, 2000, 2014)</label>
+  <label class="t"><input type="checkbox" id="tgMancha" checked> mancha urbana (1911 a 2014)</label>
   <label class="t"><input type="checkbox" id="tgSin" checked> mostrar red actual sin fechar</label>
   <label class="t"><input type="checkbox" id="tgPol" checked> calles de Polanco (piloto)</label>
   <label class="t"><input type="checkbox" id="tgCol" checked> colonias con historia (puntos)</label>
   <div class="ficha" id="ficha"><span class="eyebrow">Ficha</span><span class="note">Haz clic en una calle o en el punto de una colonia.</span></div>
-  <p class="note">Geometría real de OpenStreetMap (ODbL). Fechas de apertura asignadas por nombre y tramo a partir de fuentes publicadas; cada tramo lleva su nivel de confianza. Polanco está fechado por secciones de fraccionamiento, pendiente de verificar contra los planos de 1941 y 1952; las calles Lago y Miguel de Cervantes Saavedra que ya están en el plano de 1929 llevan "ya existe en 1929", que es fecha máxima y no año de apertura. Mancha urbana de 1990, 2000 y 2014 del Atlas of Urban Expansion (NYU, Lincoln Institute, UN-Habitat). Plano de 1911 de la Compañía Litográfica y Tipográfica, colección David Rumsey, georreferenciado con cuatro puntos de control (error menor a 30 m). Plano de 1929 de la Dirección del Catastro del DDF, hojas NW y NE, franja norte de la SE y centro y oriente de la SW, University of Minnesota Libraries, georreferenciadas con 13, 16, 16 y 19 puntos de control y empalmadas en sus cortes (error de 4 a 87 m, mediana 16 a 24 m). Mapa base de OpenStreetMap.</p>
+  <p class="note">Geometría real de OpenStreetMap (ODbL). Fechas de apertura asignadas por nombre y tramo a partir de fuentes publicadas; cada tramo lleva su nivel de confianza. Polanco está fechado por secciones de fraccionamiento, pendiente de verificar contra los planos de 1941 y 1952; las calles Lago y Miguel de Cervantes Saavedra que ya están en el plano de 1929 llevan "ya existe en 1929", que es fecha máxima y no año de apertura. Mancha urbana de 1930: manzanas con contorno continuo del plano de 1929, detectadas por computadora, más las calles entre ellas; solo donde hay hojas georreferenciadas. Mancha urbana de 1990, 2000 y 2014 del Atlas of Urban Expansion (NYU, Lincoln Institute, UN-Habitat). Plano de 1911 de la Compañía Litográfica y Tipográfica, colección David Rumsey, georreferenciado con cuatro puntos de control (error menor a 30 m). Plano de 1929 de la Dirección del Catastro del DDF, hojas NW y NE, franja norte de la SE y centro y oriente de la SW, University of Minnesota Libraries, georreferenciadas con 13, 16, 16 y 19 puntos de control y empalmadas en sus cortes (error de 4 a 87 m, mediana 16 a 24 m). Mapa base de OpenStreetMap.</p>
 </aside>
 <div id="map"></div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -163,7 +163,7 @@ function styleMancha(f){const y=f.properties.year;if(!$('tgMancha').checked)retu
   return{color:'#b98a2c',weight:1,opacity:.6,fillColor:'#d9c27a',fillOpacity:.22,interactive:false}}
 let drawReq=null;
 function update(){$('year').textContent=cur;$('slider').value=cur;if(mancha)mancha.setStyle(styleMancha);updateCols();
-  {const y=manchaYears.filter(v=>v<=cur).pop();$('manchaNote').textContent=y?('mancha urbana: límite de '+y+(y<1990?' (trazado sobre el plano de 1911, aprox.)':' (Atlas of Urban Expansion)')):'mancha urbana: sin polígono para este año'}
+  {const y=manchaYears.filter(v=>v<=cur).pop();$('manchaNote').textContent=y?('mancha urbana: límite de '+y+(y===1911?' (trazado sobre el plano de 1911, aprox.)':y===1930?' (manzanas del plano de 1929, solo donde hay hojas georreferenciadas)':' (Atlas of Urban Expansion)')):'mancha urbana: sin polígono para este año'}
   if(roads._m&&!drawReq)drawReq=requestAnimationFrame(()=>{drawReq=null;roads.draw()});
   if(cumKm.length){$('km').textContent=Math.round(cumKm[cur-1900]).toLocaleString('es-MX');$('n').textContent=cumN[cur-1900]}}
 fetch('data/zm_main_roads.geojson').then(r=>r.json()).then(d=>{ingest(d,false);index();if(!roads._m)roads.addTo(map);update()});
