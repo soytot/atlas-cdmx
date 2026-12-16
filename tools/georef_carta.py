@@ -10,19 +10,21 @@ UTM27 = CRS.from_proj4("+proj=utm +zone=14 +ellps=clrk66 +towgs84=-12,130,190 +u
 T_FWD = Transformer.from_crs("EPSG:4326", UTM27, always_xy=True)   # lon,lat -> E,N (NAD27)
 T_INV = Transformer.from_crs(UTM27, "EPSG:4326", always_xy=True)
 
-def fit_lines(dark, orient, approx, lo, hi, band=160, win=14):
+def fit_lines(dark, orient, approx, lo, hi, band=160, win=14, slope=0.0, tref=0.0):
+    """approx: posicion aproximada de cada linea en t=tref; slope: pendiente previa (pixeles por pixel)."""
     out = []
-    for p in approx:
+    for p0 in approx:
         ts = []; ps = []
         for t0 in range(lo, hi - band, band // 2):
+            p = int(round(p0 + slope*(t0 + band/2 - tref)))
             if orient == 'v':
-                prof = dark[t0:t0+band, int(p)-win:int(p)+win+1].sum(0).astype(float)
+                prof = dark[t0:t0+band, p-win:p+win+1].sum(0).astype(float)
             else:
-                prof = dark[int(p)-win:int(p)+win+1, t0:t0+band].sum(1).astype(float)
+                prof = dark[p-win:p+win+1, t0:t0+band].sum(1).astype(float)
             if prof.max() < band * 0.55: continue
             k = int(np.argmax(prof)); idx = np.arange(max(0, k-3), min(len(prof), k+4))
             c = (prof[idx]*idx).sum()/prof[idx].sum()
-            ts.append(t0+band/2); ps.append(int(p)-win+c)
+            ts.append(t0+band/2); ps.append(p-win+c)
         ts = np.array(ts); ps = np.array(ps); m = np.ones(len(ts), bool)
         for _ in range(4):
             A = np.vstack([np.ones(m.sum()), ts[m]]).T
