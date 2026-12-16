@@ -78,8 +78,8 @@ Calzada Mahatma Gandhi,Chapultepec Morales,1924,media,7,,,,,,,
 (sin nombre),"Granada, Irrigación, Anáhuac",1950,baja,9,,,,,,,
 3a Cerrada Lago Silverio,"Granada, Irrigación, Anáhuac",1950,baja,1,,,,,,,
 Avenida Irrigación,"Granada, Irrigación, Anáhuac",1950,baja,2,,,,,,,
-Avenida Río San Joaquín,"Granada, Irrigación, Anáhuac",1979,baja,5,,,,,,,
-Boulevard Miguel de Cervantes Saavedra,"Granada, Irrigación, Anáhuac",2008,baja,3,,parcial,,,,"Plano de la Ciudad de México 1929, Dirección del Catastro DDF, 1:10,000, hoja NW (U. of Minnesota, p16022coll205:689)","En 1929 es la Calle Miguel Cervantes Saavedra, rotulada y con trazo continuo entre Lago Zurich y Lago Victoria: 2 de los 3 tramos llevan 1929 en el mapa. El tramo al poniente de Lago Zurich cae en trazo discontinuo y quedó sin fecha. El año asignado (2008) quedaba tarde."
+Avenida Río San Joaquín,"Granada, Irrigación, Anáhuac",1979,baja,5,,,,no,,"Carta 1:25,000 de 1952, hoja 71 Cd. México (UC Berkeley, registro 105339)","1952: En 1952 el eje es el cauce abierto del río San Joaquín, no una calle."
+Boulevard Miguel de Cervantes Saavedra,"Granada, Irrigación, Anáhuac",2008,baja,3,,parcial,,no,,"Plano de la Ciudad de México 1929, Dirección del Catastro DDF, 1:10,000, hoja NW (U. of Minnesota, p16022coll205:689); Carta 1:25,000 de 1952, hoja 71 Cd. México (UC Berkeley, registro 105339)","En 1929 es la Calle Miguel Cervantes Saavedra, rotulada y con trazo continuo entre Lago Zurich y Lago Victoria: 2 de los 3 tramos llevan 1929 en el mapa. El tramo al poniente de Lago Zurich cae en trazo discontinuo y quedó sin fecha. El año asignado (2008) quedaba tarde. 1952: En 1952 el tramo va con trazo discontinuo, el mismo de 1929; queda sin fecha."
 Calle Ferrocarril de Cuernavaca,"Granada, Irrigación, Anáhuac",1950,baja,8,,,,,,,
 Calle Lago Como,"Granada, Irrigación, Anáhuac",1950,baja,1,,,,,,,
 Calle Lago Filt,"Granada, Irrigación, Anáhuac",1950,baja,1,,,,,,,
@@ -88,12 +88,12 @@ Calle Lago Iseo,"Granada, Irrigación, Anáhuac",1950,baja,3,,,,,,,
 Calle Lago Manitoba,"Granada, Irrigación, Anáhuac",1950,baja,1,,,,,,,
 Calle Lago Mask,"Granada, Irrigación, Anáhuac",1950,baja,1,,sí,,,,"Plano de la Ciudad de México 1929, Dirección del Catastro DDF, 1:10,000, hoja NW (U. of Minnesota, p16022coll205:689)","Rotulada en 1929 con manzanas numeradas entre la Avenida Amado Ramírez, el Sanatorio de la Beneficencia Española y la Cervecería Modelo; el año asignado (1950) queda tarde."
 Calle Lago Muritz,"Granada, Irrigación, Anáhuac",1950,baja,2,,,,,,,
-Calle Lago Neuchatel,"Granada, Irrigación, Anáhuac",1950,baja,1,,parcial,,,,"Plano de la Ciudad de México 1929, Dirección del Catastro DDF, 1:10,000, hoja NW (U. of Minnesota, p16022coll205:689)","Rotulada en 1929 (C. LAGO NEUCHATEL) en las manzanas entre la Avenida de los Morales y la Calle Miguel Cervantes Saavedra. El único tramo del archivo queda más al norte, en zona de trazo discontinuo que la leyenda no explica; en el mapa quedó sin fecha."
+Calle Lago Neuchatel,"Granada, Irrigación, Anáhuac",1950,baja,1,,parcial,,sí,,"Plano de la Ciudad de México 1929, Dirección del Catastro DDF, 1:10,000, hoja NW (U. of Minnesota, p16022coll205:689); Carta 1:25,000 de 1952, hoja 71 Cd. México (UC Berkeley, registro 105339)","Rotulada en 1929 (C. LAGO NEUCHATEL) en las manzanas entre la Avenida de los Morales y la Calle Miguel Cervantes Saavedra. El único tramo del archivo queda más al norte, en zona de trazo discontinuo que la leyenda no explica; en el mapa quedó sin fecha. 1952: Trazo continuo en 1952 entre manzanas; pasa a ""ya existe en 1952""."
 Calle Lago Seúl,"Granada, Irrigación, Anáhuac",1950,baja,1,,,,,,,
 Calle Lago Silverio,"Granada, Irrigación, Anáhuac",1950,baja,1,,,,,,,
 Calle Lago Victoria,"Granada, Irrigación, Anáhuac",1950,baja,1,,sí,,,,"Plano de la Ciudad de México 1929, Dirección del Catastro DDF, 1:10,000, hoja NW (U. of Minnesota, p16022coll205:689)","Rotulada en 1929 con manzanas numeradas entre la Avenida Amado Ramírez, el Sanatorio de la Beneficencia Española y la Cervecería Modelo; el año asignado (1950) queda tarde."
 Calle Lago Xochimilco,"Granada, Irrigación, Anáhuac",1950,baja,1,,,,,,,
-Calle Lago Zurich,"Granada, Irrigación, Anáhuac",1950,baja,2,,parcial,,,,"Plano de la Ciudad de México 1929, Dirección del Catastro DDF, 1:10,000, hoja NW (U. of Minnesota, p16022coll205:689)","Rotulada en 1929 (C. LAGO ZURICH). De los 2 tramos, el que cruza la fila de manzanas al norte de Cervantes Saavedra va en trazo continuo (1929 en el mapa); el que sigue al norte hasta el río San Joaquín cae en trazo discontinuo y quedó sin fecha."
+Calle Lago Zurich,"Granada, Irrigación, Anáhuac",1950,baja,2,,parcial,,sí,,"Plano de la Ciudad de México 1929, Dirección del Catastro DDF, 1:10,000, hoja NW (U. of Minnesota, p16022coll205:689); Carta 1:25,000 de 1952, hoja 71 Cd. México (UC Berkeley, registro 105339)","Rotulada en 1929 (C. LAGO ZURICH). De los 2 tramos, el que cruza la fila de manzanas al norte de Cervantes Saavedra va en trazo continuo (1929 en el mapa); el que sigue al norte hasta el río San Joaquín cae en trazo discontinuo y quedó sin fecha. 1952: Trazo continuo en 1952 entre el río y la vía; pasa a ""ya existe en 1952""."
 Calle Lago de la Mancha,"Granada, Irrigación, Anáhuac",1950,baja,2,,,,,,,
 Calle Laguna Yuriria,"Granada, Irrigación, Anáhuac",1950,baja,2,,,,,,,
 Calle Laguna de Mayrán,"Granada, Irrigación, Anáhuac",1950,baja,4,,,,,,,
@@ -109,7 +109,7 @@ Cerada Miguel de Cervantes,"Granada, Irrigación, Anáhuac",1950,baja,1,,,,,,,
 Cerrada 2da Lago Muritz,"Granada, Irrigación, Anáhuac",1950,baja,1,,,,,,,
 Lago Bangueolo,"Granada, Irrigación, Anáhuac",1950,baja,1,,sí,,,,"Plano de la Ciudad de México 1929, Dirección del Catastro DDF, 1:10,000, hoja NW (U. of Minnesota, p16022coll205:689)","Rotulada en 1929 con manzanas numeradas entre la Avenida Amado Ramírez, el Sanatorio de la Beneficencia Española y la Cervecería Modelo; el año asignado (1950) queda tarde."
 Privada Miguel de Cervantes,"Granada, Irrigación, Anáhuac",1950,baja,1,,sí,,,,"Plano de la Ciudad de México 1929, Dirección del Catastro DDF, 1:10,000, hoja NW (U. of Minnesota, p16022coll205:689)","En 1929 es la Cda. M. Cervantes Saavedra, rotulada y con trazo continuo, de la Calle Miguel Cervantes Saavedra hacia el río San Joaquín (1929 en el mapa)."
-Prolongación Moliere,"Granada, Irrigación, Anáhuac",2008,baja,7,,,,,,,
+Prolongación Moliere,"Granada, Irrigación, Anáhuac",2008,baja,7,,,,parcial,,"Carta 1:25,000 de 1952, hoja 71 Cd. México (UC Berkeley, registro 105339)",1952: Sin comprobar: junto a la vía del Ferrocarril de Cuernavaca no se separa el trazo de la calle del de la vía ni de la cuadrícula; los 7 tramos siguen con su año.
 (sin nombre),Lomas de Chapultepec,1922,media,25,,,,,,,
 Autopista Urbana Norte,Lomas de Chapultepec,2012,alta,8,,,,,,,
 Avenida Alpes,Lomas de Chapultepec,1922,media,1,,,,,,,
@@ -121,8 +121,8 @@ Avenida Montes Pirineos,Lomas de Chapultepec,1922,media,1,,,,,,,
 Avenida Paseo de la Reforma,Lomas de Chapultepec,1922,alta,2,,,,,,,
 Avenida Paseo de las Palmas,Lomas de Chapultepec,1922,media,15,,,,,,,
 Avenida Tecamachalco,Lomas de Chapultepec,1922,media,2,,,,,,,
-Boulevard Manuel Ávila Camacho,Lomas de Chapultepec,1957,alta,19,,,,,,,
-Boulevard Miguel de Cervantes Saavedra,Lomas de Chapultepec,2008,media,1,,,,,,,
+Boulevard Manuel Ávila Camacho,Lomas de Chapultepec,1957,alta,19,,,,sí,,"Carta 1:25,000 de 1952, hoja 71 Cd. México (UC Berkeley, registro 105339)","1952: Vía ancha de trazo grueso continuo en 1952 en este eje; los 19 tramos pasan a ""ya existe en 1952""."
+Boulevard Miguel de Cervantes Saavedra,Lomas de Chapultepec,2008,media,1,,,,no,,"Carta 1:25,000 de 1952, hoja 71 Cd. México (UC Berkeley, registro 105339)","1952: En 1952 el tramo va con trazo discontinuo, el mismo de 1929; queda sin fecha."
 Calle Barrilaco,Lomas de Chapultepec,1922,media,1,,,,,,,
 Calle Batalla de Celaya,Lomas de Chapultepec,1922,media,2,,,,,,,
 Calle Blas Pascal,Lomas de Chapultepec,1922,media,1,,,,,,,
@@ -173,7 +173,7 @@ Avenida Eugenio Sue,Polanco I y II,1938,media,2,,no,,,,"Plano de la Ciudad de M�
 Avenida Homero,Polanco I y II,1938,alta,7,,no,,,,"Plano de la Ciudad de México 1929, Dirección del Catastro DDF, 1:10,000, hoja NW (U. of Minnesota, p16022coll205:689)","En 1929 la zona está rotulada ""Terrenos de la antigua Hacienda de los Morales"", sin traza."
 Avenida Horacio,Polanco I y II,1938,alta,20,,no,,,,"Plano de la Ciudad de México 1929, Dirección del Catastro DDF, 1:10,000, hoja NW (U. of Minnesota, p16022coll205:689)","En 1929 la zona está rotulada ""Terrenos de la antigua Hacienda de los Morales"", sin traza."
 Avenida Luis Gonzaga Urbina,Polanco I y II,1938,media,3,,no,,,,"Plano de la Ciudad de México 1929, Dirección del Catastro DDF, 1:10,000, hoja NW (U. of Minnesota, p16022coll205:689)","En 1929 la zona está rotulada ""Terrenos de la antigua Hacienda de los Morales"", sin traza."
-Avenida Moliere,Polanco I y II,1938,media,10,,no,,,,"Plano de la Ciudad de México 1929, Dirección del Catastro DDF, 1:10,000, hoja NW (U. of Minnesota, p16022coll205:689)","En 1929 la zona está rotulada ""Terrenos de la antigua Hacienda de los Morales"", sin traza."
+Avenida Moliere,Polanco I y II,1938,media,10,,no,,sí,,"Plano de la Ciudad de México 1929, Dirección del Catastro DDF, 1:10,000, hoja NW (U. of Minnesota, p16022coll205:689); Carta 1:25,000 de 1952, hoja 71 Cd. México (UC Berkeley, registro 105339)","En 1929 la zona está rotulada ""Terrenos de la antigua Hacienda de los Morales"", sin traza. 1952: Avenida con trazo continuo en 1952; pasa a ""ya existe en 1952""."
 Avenida Paseo de la Reforma,Polanco I y II,1922,alta,14,,,,,,,
 Avenida Presidente Masaryk,Polanco I y II,1938,alta,6,,no,,,,"Plano de la Ciudad de México 1929, Dirección del Catastro DDF, 1:10,000, hoja NW (U. of Minnesota, p16022coll205:689)","En 1929 la zona está rotulada ""Terrenos de la antigua Hacienda de los Morales"", sin traza."
 Avenida Thiers,Polanco I y II,1938,media,7,,no,,,,"Plano de la Ciudad de México 1929, Dirección del Catastro DDF, 1:10,000, hoja NW (U. of Minnesota, p16022coll205:689)","En 1929 la zona está rotulada ""Terrenos de la antigua Hacienda de los Morales"", sin traza."
@@ -236,8 +236,8 @@ Sudermann,Polanco I y II,1938,media,1,,no,,,,"Plano de la Ciudad de México 1929
 (sin nombre),"Polanco III, Reforma",1945,baja,34,,,,,,,
 Avenida Ejército Nacional Mexicano,"Polanco III, Reforma",1950,baja,23,,,,,,,
 Avenida Ejército Nacional Oriente,"Polanco III, Reforma",1950,baja,1,,,,,,,
-Avenida Moliere,"Polanco III, Reforma",2008,baja,3,,,,,,,
-Avenida Río San Joaquín,"Polanco III, Reforma",1979,baja,16,,,,,,,
+Avenida Moliere,"Polanco III, Reforma",2008,baja,3,,,,sí,,"Carta 1:25,000 de 1952, hoja 71 Cd. México (UC Berkeley, registro 105339)","1952: Avenida con trazo continuo en 1952; pasa a ""ya existe en 1952""."
+Avenida Río San Joaquín,"Polanco III, Reforma",1979,baja,16,,,,no,,"Carta 1:25,000 de 1952, hoja 71 Cd. México (UC Berkeley, registro 105339)","1952: En 1952 el eje es el cauce abierto del río San Joaquín, no una calle."
 Avenida Thiers,"Polanco III, Reforma",1945,baja,1,,,,,,,
 Boulevard Miguel de Cervantes Saavedra,"Polanco III, Reforma",2008,baja,1,,sí,,,,"Plano de la Ciudad de México 1929, Dirección del Catastro DDF, 1:10,000, hoja NW (U. of Minnesota, p16022coll205:689)","en 1929 ""Calle Miguel Cervantes Saavedra"" y una cerrada; Rotulada en 1929 con manzanas numeradas entre la Avenida Amado Ramírez, el Sanatorio de la Beneficencia Española y la Cervecería Modelo; el año asignado (2008) queda tarde."
 Calle Alfredo de Musset,"Polanco III, Reforma",1945,baja,1,,,,,,,
@@ -272,8 +272,8 @@ Calzada General Mariano Escobedo,"Polanco III, Reforma",1945,baja,6,,,,,,,
 Cerrada Primera Séneca,"Polanco III, Reforma",1945,baja,2,,,,,,,
 Cerrada Segunda Séneca,"Polanco III, Reforma",1945,baja,2,,,,,,,
 Lago Rodolfo,"Polanco III, Reforma",1945,baja,1,,sí,,,,"Plano de la Ciudad de México 1929, Dirección del Catastro DDF, 1:10,000, hoja NW (U. of Minnesota, p16022coll205:689)","Rotulada en 1929 con manzanas numeradas entre la Avenida Amado Ramírez, el Sanatorio de la Beneficencia Española y la Cervecería Modelo; el año asignado (1945) queda tarde."
-Privada Moliere,"Polanco III, Reforma",2008,baja,2,,,,,,,
-Prolongación Moliere,"Polanco III, Reforma",2008,baja,3,,,,,,,
+Privada Moliere,"Polanco III, Reforma",2008,baja,2,,,,parcial,,"Carta 1:25,000 de 1952, hoja 71 Cd. México (UC Berkeley, registro 105339)",1952: Sin comprobar: los 2 tramos caen sobre una línea de la cuadrícula de la hoja; siguen con su año.
+Prolongación Moliere,"Polanco III, Reforma",2008,baja,3,,,,sí,,"Carta 1:25,000 de 1952, hoja 71 Cd. México (UC Berkeley, registro 105339)","1952: Avenida con trazo continuo en 1952; pasa a ""ya existe en 1952""."
 (sin nombre),Polanco IV y V,1948,baja,45,,,,,,,
 Andador Jesús Camacho Morelos,Polanco IV y V,1948,baja,1,,,,,,,
 Anillo Periférico,Polanco IV y V,1957,alta,2,,,,,,,
@@ -290,8 +290,8 @@ Avenida Paseo de la Reforma,Polanco IV y V,1922,alta,5,,,,,,,
 Avenida Paseo de las Palmas,Polanco IV y V,1922,baja,7,,,,,,,
 Avenida Presidente Masaryk,Polanco IV y V,1938,alta,7,,,,,,,
 Avenida Tecamachalco,Polanco IV y V,1948,baja,1,,,,,,,
-Boulevard Manuel Ávila Camacho,Polanco IV y V,1957,alta,18,,,,,,,
-Boulevard Miguel de Cervantes Saavedra,Polanco IV y V,2008,baja,6,,,,,,,
+Boulevard Manuel Ávila Camacho,Polanco IV y V,1957,alta,18,,,,parcial,,"Carta 1:25,000 de 1952, hoja 71 Cd. México (UC Berkeley, registro 105339)","1952: 2 de 18 tramos comprobados (al norponiente del cruce con la vía); los 16 restantes están en el cruce con la vía y sus rampas, donde no se separa la calle de la vía, y siguen con su año."
+Boulevard Miguel de Cervantes Saavedra,Polanco IV y V,2008,baja,6,,,,sí,,"Carta 1:25,000 de 1952, hoja 71 Cd. México (UC Berkeley, registro 105339)","1952: Trazo continuo y camellón en 1952; los 6 tramos pasan a ""ya existe en 1952""."
 Calle Arboleda,Polanco IV y V,1948,baja,1,,,,,,,
 Calle Barrilaco,Polanco IV y V,1948,baja,1,,,,,,,
 Calle Benito Pérez Galdós,Polanco IV y V,1948,baja,3,,,,,,,
